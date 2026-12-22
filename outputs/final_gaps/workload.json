@@ -1,0 +1,42 @@
+{
+ "counts": {
+  "pages": 700,
+  "A": 321,
+  "B": 1147,
+  "C": 845,
+  "C_unlisted": 431,
+  "auto_lines": 365,
+  "auto_wrong": 44,
+  "auto_wrong_real": 44,
+  "deferred_items": 3936,
+  "deferred_items_with_gold": 1867,
+  "output_lines": 1760,
+  "names_to_review": 3481,
+  "names_with_gold": 1145,
+  "B_outputonly": 919,
+  "outputonly_items": 1338,
+  "outputonly_sizes": 1720,
+  "outputonly_items_with_gold": 925,
+  "mean_set_size": 1.2184959349593496,
+  "threshold": 0.88807,
+  "q": 0.96766
+ },
+ "per_100_pages": {
+  "A": 45.9,
+  "B": 163.9,
+  "C": 120.7,
+  "C_unlisted": 61.6,
+  "auto_lines": 52.1,
+  "auto_wrong": 6.3,
+  "auto_wrong_real": 6.3,
+  "deferred_items": 562.3,
+  "deferred_items_with_gold": 266.7,
+  "output_lines": 251.4,
+  "names_to_review": 497.3,
+  "names_with_gold": 163.6,
+  "B_outputonly": 131.3,
+  "outputonly_items": 191.1,
+  "outputonly_sizes": 245.7,
+  "outputonly_items_with_gold": 132.1
+ }
+}

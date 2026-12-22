@@ -1,0 +1,450 @@
+{
+ "grid_accept_fracs": [
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.35,
+  0.4,
+  0.45,
+  0.5,
+  0.55,
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95,
+  1.0
+ ],
+ "tau_test": 0.175,
+ "switch_test": 0.5,
+ "dev_gold": 1010,
+ "test_gold": 2313,
+ "all_lines": {
+  "dev": {
+   "lambda": 0.0,
+   "accepted_lines": 771,
+   "accepted_frac": 1.0,
+   "error_rate": 0.2607003891050584,
+   "wrong_real_rate": 0.2503242542153048,
+   "auto_recall": 0.5643564356435643,
+   "errors": 201
+  },
+  "test": {
+   "lambda": 0.0,
+   "accepted_lines": 1904,
+   "accepted_frac": 1.0,
+   "error_rate": 0.3161764705882353,
+   "wrong_real_rate": 0.2977941176470588,
+   "auto_recall": 0.562905317769131,
+   "errors": 602
+  }
+ },
+ "guarantee": {
+  "0.05": {
+   "lambda": null
+  },
+  "0.1": {
+   "lambda": null
+  },
+  "0.15": {
+   "lambda": null
+  }
+ },
+ "curves": {
+  "dev": [
+   {
+    "lambda": 0.9791,
+    "accepted_lines": 39,
+    "accepted_frac": 0.05058365758754864,
+    "error_rate": 0.1282051282051282,
+    "wrong_real_rate": 0.1282051282051282,
+    "auto_recall": 0.033663366336633666,
+    "errors": 5
+   },
+   {
+    "lambda": 0.9711,
+    "accepted_lines": 78,
+    "accepted_frac": 0.10116731517509728,
+    "error_rate": 0.11538461538461539,
+    "wrong_real_rate": 0.11538461538461539,
+    "auto_recall": 0.06831683168316832,
+    "errors": 9
+   },
+   {
+    "lambda": 0.9626,
+    "accepted_lines": 116,
+    "accepted_frac": 0.1504539559014267,
+    "error_rate": 0.13793103448275862,
+    "wrong_real_rate": 0.13793103448275862,
+    "auto_recall": 0.09900990099009901,
+    "errors": 16
+   },
+   {
+    "lambda": 0.9513,
+    "accepted_lines": 155,
+    "accepted_frac": 0.20103761348897536,
+    "error_rate": 0.14838709677419354,
+    "wrong_real_rate": 0.14838709677419354,
+    "auto_recall": 0.1306930693069307,
+    "errors": 23
+   },
+   {
+    "lambda": 0.9388,
+    "accepted_lines": 193,
+    "accepted_frac": 0.2503242542153048,
+    "error_rate": 0.14507772020725387,
+    "wrong_real_rate": 0.14507772020725387,
+    "auto_recall": 0.16336633663366337,
+    "errors": 28
+   },
+   {
+    "lambda": 0.9235,
+    "accepted_lines": 232,
+    "accepted_frac": 0.3009079118028534,
+    "error_rate": 0.1336206896551724,
+    "wrong_real_rate": 0.1336206896551724,
+    "auto_recall": 0.19900990099009902,
+    "errors": 31
+   },
+   {
+    "lambda": 0.8999,
+    "accepted_lines": 270,
+    "accepted_frac": 0.35019455252918286,
+    "error_rate": 0.14814814814814814,
+    "wrong_real_rate": 0.14814814814814814,
+    "auto_recall": 0.22772277227722773,
+    "errors": 40
+   },
+   {
+    "lambda": 0.8705,
+    "accepted_lines": 309,
+    "accepted_frac": 0.40077821011673154,
+    "error_rate": 0.1553398058252427,
+    "wrong_real_rate": 0.1553398058252427,
+    "auto_recall": 0.2584158415841584,
+    "errors": 48
+   },
+   {
+    "lambda": 0.8327,
+    "accepted_lines": 347,
+    "accepted_frac": 0.45006485084306097,
+    "error_rate": 0.15561959654178675,
+    "wrong_real_rate": 0.15273775216138327,
+    "auto_recall": 0.2900990099009901,
+    "errors": 54
+   },
+   {
+    "lambda": 0.7851,
+    "accepted_lines": 386,
+    "accepted_frac": 0.5006485084306096,
+    "error_rate": 0.16062176165803108,
+    "wrong_real_rate": 0.15803108808290156,
+    "auto_recall": 0.3207920792079208,
+    "errors": 62
+   },
+   {
+    "lambda": 0.7216,
+    "accepted_lines": 424,
+    "accepted_frac": 0.5499351491569391,
+    "error_rate": 0.17452830188679244,
+    "wrong_real_rate": 0.16981132075471697,
+    "auto_recall": 0.3465346534653465,
+    "errors": 74
+   },
+   {
+    "lambda": 0.6353,
+    "accepted_lines": 463,
+    "accepted_frac": 0.6005188067444877,
+    "error_rate": 0.19222462203023757,
+    "wrong_real_rate": 0.1879049676025918,
+    "auto_recall": 0.3702970297029703,
+    "errors": 89
+   },
+   {
+    "lambda": 0.5637,
+    "accepted_lines": 501,
+    "accepted_frac": 0.6498054474708171,
+    "error_rate": 0.2055888223552894,
+    "wrong_real_rate": 0.20159680638722555,
+    "auto_recall": 0.3940594059405941,
+    "errors": 103
+   },
+   {
+    "lambda": 0.4734,
+    "accepted_lines": 540,
+    "accepted_frac": 0.7003891050583657,
+    "error_rate": 0.21296296296296297,
+    "wrong_real_rate": 0.20925925925925926,
+    "auto_recall": 0.4207920792079208,
+    "errors": 115
+   },
+   {
+    "lambda": 0.4082,
+    "accepted_lines": 578,
+    "accepted_frac": 0.7496757457846952,
+    "error_rate": 0.21453287197231835,
+    "wrong_real_rate": 0.21107266435986158,
+    "auto_recall": 0.4495049504950495,
+    "errors": 124
+   },
+   {
+    "lambda": 0.3323,
+    "accepted_lines": 617,
+    "accepted_frac": 0.8002594033722439,
+    "error_rate": 0.22690437601296595,
+    "wrong_real_rate": 0.2171799027552674,
+    "auto_recall": 0.47227722772277225,
+    "errors": 140
+   },
+   {
+    "lambda": 0.2736,
+    "accepted_lines": 655,
+    "accepted_frac": 0.8495460440985733,
+    "error_rate": 0.2381679389312977,
+    "wrong_real_rate": 0.22748091603053436,
+    "auto_recall": 0.49405940594059405,
+    "errors": 156
+   },
+   {
+    "lambda": 0.2206,
+    "accepted_lines": 694,
+    "accepted_frac": 0.9001297016861219,
+    "error_rate": 0.2579250720461095,
+    "wrong_real_rate": 0.2478386167146974,
+    "auto_recall": 0.5099009900990099,
+    "errors": 179
+   },
+   {
+    "lambda": 0.0267,
+    "accepted_lines": 732,
+    "accepted_frac": 0.9494163424124513,
+    "error_rate": 0.26366120218579236,
+    "wrong_real_rate": 0.2527322404371585,
+    "auto_recall": 0.5336633663366337,
+    "errors": 193
+   },
+   {
+    "lambda": 0.0035,
+    "accepted_lines": 771,
+    "accepted_frac": 1.0,
+    "error_rate": 0.2607003891050584,
+    "wrong_real_rate": 0.2503242542153048,
+    "auto_recall": 0.5643564356435643,
+    "errors": 201
+   }
+  ],
+  "test": [
+   {
+    "lambda": 0.9791,
+    "accepted_lines": 88,
+    "accepted_frac": 0.046218487394957986,
+    "error_rate": 0.125,
+    "wrong_real_rate": 0.125,
+    "auto_recall": 0.03329009943795936,
+    "errors": 11
+   },
+   {
+    "lambda": 0.9711,
+    "accepted_lines": 162,
+    "accepted_frac": 0.08508403361344538,
+    "error_rate": 0.1419753086419753,
+    "wrong_real_rate": 0.1419753086419753,
+    "auto_recall": 0.06009511456982274,
+    "errors": 23
+   },
+   {
+    "lambda": 0.9626,
+    "accepted_lines": 231,
+    "accepted_frac": 0.1213235294117647,
+    "error_rate": 0.12987012987012986,
+    "wrong_real_rate": 0.12987012987012986,
+    "auto_recall": 0.08690012970168612,
+    "errors": 30
+   },
+   {
+    "lambda": 0.9513,
+    "accepted_lines": 314,
+    "accepted_frac": 0.16491596638655462,
+    "error_rate": 0.1464968152866242,
+    "wrong_real_rate": 0.14012738853503184,
+    "auto_recall": 0.11586683960224817,
+    "errors": 46
+   },
+   {
+    "lambda": 0.9388,
+    "accepted_lines": 387,
+    "accepted_frac": 0.2032563025210084,
+    "error_rate": 0.15503875968992248,
+    "wrong_real_rate": 0.14987080103359174,
+    "auto_recall": 0.14137483787289234,
+    "errors": 60
+   },
+   {
+    "lambda": 0.9235,
+    "accepted_lines": 454,
+    "accepted_frac": 0.23844537815126052,
+    "error_rate": 0.15638766519823788,
+    "wrong_real_rate": 0.14757709251101322,
+    "auto_recall": 0.16558581928231733,
+    "errors": 71
+   },
+   {
+    "lambda": 0.8999,
+    "accepted_lines": 563,
+    "accepted_frac": 0.2956932773109244,
+    "error_rate": 0.17229129662522202,
+    "wrong_real_rate": 0.16518650088809947,
+    "auto_recall": 0.2014699524427151,
+    "errors": 97
+   },
+   {
+    "lambda": 0.8705,
+    "accepted_lines": 640,
+    "accepted_frac": 0.33613445378151263,
+    "error_rate": 0.1734375,
+    "wrong_real_rate": 0.165625,
+    "auto_recall": 0.2287073065283182,
+    "errors": 111
+   },
+   {
+    "lambda": 0.8327,
+    "accepted_lines": 729,
+    "accepted_frac": 0.38287815126050423,
+    "error_rate": 0.1700960219478738,
+    "wrong_real_rate": 0.16186556927297668,
+    "auto_recall": 0.26156506701253784,
+    "errors": 124
+   },
+   {
+    "lambda": 0.7851,
+    "accepted_lines": 813,
+    "accepted_frac": 0.4269957983193277,
+    "error_rate": 0.1795817958179582,
+    "wrong_real_rate": 0.17097170971709716,
+    "auto_recall": 0.2883700821444012,
+    "errors": 146
+   },
+   {
+    "lambda": 0.7216,
+    "accepted_lines": 892,
+    "accepted_frac": 0.4684873949579832,
+    "error_rate": 0.17825112107623317,
+    "wrong_real_rate": 0.16591928251121077,
+    "auto_recall": 0.3169044530912235,
+    "errors": 159
+   },
+   {
+    "lambda": 0.6353,
+    "accepted_lines": 978,
+    "accepted_frac": 0.5136554621848739,
+    "error_rate": 0.18813905930470348,
+    "wrong_real_rate": 0.17484662576687116,
+    "auto_recall": 0.34327712926934717,
+    "errors": 184
+   },
+   {
+    "lambda": 0.5637,
+    "accepted_lines": 1048,
+    "accepted_frac": 0.5504201680672269,
+    "error_rate": 0.1984732824427481,
+    "wrong_real_rate": 0.18416030534351144,
+    "auto_recall": 0.3631647211413748,
+    "errors": 208
+   },
+   {
+    "lambda": 0.4734,
+    "accepted_lines": 1146,
+    "accepted_frac": 0.601890756302521,
+    "error_rate": 0.21553228621291448,
+    "wrong_real_rate": 0.19895287958115182,
+    "auto_recall": 0.38867271941201903,
+    "errors": 247
+   },
+   {
+    "lambda": 0.4082,
+    "accepted_lines": 1217,
+    "accepted_frac": 0.6391806722689075,
+    "error_rate": 0.23582580115036977,
+    "wrong_real_rate": 0.21939194741166804,
+    "auto_recall": 0.40207522697795073,
+    "errors": 287
+   },
+   {
+    "lambda": 0.3323,
+    "accepted_lines": 1327,
+    "accepted_frac": 0.696953781512605,
+    "error_rate": 0.2614920874152223,
+    "wrong_real_rate": 0.24415975885455915,
+    "auto_recall": 0.4236921746649373,
+    "errors": 347
+   },
+   {
+    "lambda": 0.2736,
+    "accepted_lines": 1428,
+    "accepted_frac": 0.75,
+    "error_rate": 0.2766106442577031,
+    "wrong_real_rate": 0.25840336134453784,
+    "auto_recall": 0.4466061392131431,
+    "errors": 395
+   },
+   {
+    "lambda": 0.2206,
+    "accepted_lines": 1529,
+    "accepted_frac": 0.803046218487395,
+    "error_rate": 0.302158273381295,
+    "wrong_real_rate": 0.2831916285153695,
+    "auto_recall": 0.461305663640294,
+    "errors": 462
+   },
+   {
+    "lambda": 0.0267,
+    "accepted_lines": 1713,
+    "accepted_frac": 0.8996848739495799,
+    "error_rate": 0.3222416812609457,
+    "wrong_real_rate": 0.3018096906012843,
+    "auto_recall": 0.5019455252918288,
+    "errors": 552
+   },
+   {
+    "lambda": 0.0035,
+    "accepted_lines": 1904,
+    "accepted_frac": 1.0,
+    "error_rate": 0.3161764705882353,
+    "wrong_real_rate": 0.2977941176470588,
+    "auto_recall": 0.562905317769131,
+    "errors": 602
+   }
+  ]
+ },
+ "candidate_sets": {
+  "beta": 0.1,
+  "q": 0.82548,
+  "defer_lambda": 1.0,
+  "dev": {
+   "deferred_gold_lines": 596,
+   "true_in_options": 513,
+   "coverage_given_in_options": 0.9025341130604289,
+   "coverage_all_deferred": 0.7768456375838926,
+   "mean_set_size": 0.9966442953020134,
+   "empty_set_frac": 0.03355704697986577,
+   "mean_size_nonempty": 1.03125,
+   "median_set_size": 1.0
+  },
+  "test": {
+   "deferred_gold_lines": 1327,
+   "true_in_options": 1130,
+   "coverage_given_in_options": 0.8716814159292036,
+   "coverage_all_deferred": 0.7422758100979653,
+   "mean_set_size": 0.9804069329314242,
+   "empty_set_frac": 0.06254709871891484,
+   "mean_size_nonempty": 1.0458199356913183,
+   "median_set_size": 1.0
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "triggered_pages": 56,
+ "pages_with_detections": 296,
+ "reading_stage_losses": 171,
+ "recovered_on_triggered_pages": 4,
+ "recovered_any_page": 6,
+ "examples": [
+  [
+   "rosita",
+   "[redacted]"
+  ],
+  [
+   "dexamethasone",
+   "[redacted]"
+  ],
+  [
+   "panadol",
+   "[redacted]"
+  ],
+  [
+   "recoxitro",
+   "[redacted]"
+  ]
+ ],
+ "decision": "below ceiling, not run"
+}

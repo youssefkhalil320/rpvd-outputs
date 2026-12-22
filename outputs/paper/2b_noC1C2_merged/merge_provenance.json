@@ -1,0 +1,7 @@
+{
+ "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+ "adapters": [],
+ "best_of": "outputs/generality/2b_real",
+ "selected": "outputs/generality/2b_real/dev_eval/epoch_1_adapter",
+ "dev_post_search_f1": 0.3383233532934132
+}

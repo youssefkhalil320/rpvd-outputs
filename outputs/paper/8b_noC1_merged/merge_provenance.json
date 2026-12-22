@@ -1,0 +1,7 @@
+{
+ "base_model": "Qwen/Qwen3-VL-8B-Instruct",
+ "adapters": [],
+ "best_of": "outputs/paper/8b_noC1",
+ "selected": "outputs/paper/8b_noC1/dev_eval/epoch_3_adapter",
+ "dev_post_search_f1": 0.44544544544544545
+}

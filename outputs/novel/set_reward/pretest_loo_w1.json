@@ -1,0 +1,11 @@
+{
+ "groups": 952,
+ "weight": 1.0,
+ "median_spearman": 1.0,
+ "mean_spearman": 0.9508053221288516,
+ "advantage_sign_flips": 0.05225840336134454,
+ "best_sample_changed": 0.09558823529411764,
+ "answers_with_nonzero_marginal": 0.16268382352941177,
+ "max_spearman": 0.95,
+ "go": false
+}

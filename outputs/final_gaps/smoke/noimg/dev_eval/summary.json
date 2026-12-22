@@ -1,0 +1,11 @@
+[
+ {
+  "epoch": 1,
+  "accuracy": 0.65,
+  "positive_accuracy": 0.14285714285714285,
+  "none_precision": 0.7058823529411765,
+  "none_recall": 0.9230769230769231,
+  "support4_accuracy": 0.2,
+  "items": 20
+ }
+]

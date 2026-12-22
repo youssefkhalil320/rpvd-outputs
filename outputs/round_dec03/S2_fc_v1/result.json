@@ -1,0 +1,33 @@
+{
+ "variant": "S2_fc_v1",
+ "config": {
+  "verifier": "v1",
+  "fc": true
+ },
+ "f1": 63.07,
+ "precision": 72.95,
+ "recall": 55.54,
+ "wrong_drug": 26.4,
+ "fold_tau_switch": [
+  [
+   0.3,
+   0.6
+  ]
+ ],
+ "escape_picks": null,
+ "vs_incumbent": {
+  "d_f1": 0.48,
+  "d_f1_ci": [
+   -0.52,
+   1.47
+  ],
+  "p_f1_not_better": 0.1701,
+  "d_wrong": -0.02,
+  "d_wrong_ci": [
+   -1.61,
+   1.53
+  ],
+  "p_wrong_not_increased": 0.5031
+ },
+ "accepted": false
+}

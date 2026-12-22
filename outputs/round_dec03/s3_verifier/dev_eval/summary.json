@@ -1,0 +1,20 @@
+[
+ {
+  "epoch": 1,
+  "accuracy": 0.7662192393736018,
+  "positive_accuracy": 0.7014285714285714,
+  "none_precision": 0.9151550614394383,
+  "none_recall": 0.7891019172552977,
+  "support4_accuracy": 0.6768018018018018,
+  "items": 2682
+ },
+ {
+  "epoch": 2,
+  "accuracy": 0.8001491424310216,
+  "positive_accuracy": 0.7042857142857143,
+  "none_precision": 0.9137645107794361,
+  "none_recall": 0.8340060544904138,
+  "support4_accuracy": 0.7027027027027027,
+  "items": 2682
+ }
+]

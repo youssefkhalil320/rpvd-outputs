@@ -1,0 +1,23 @@
+{
+ "rule": "vote",
+ "dev_cv": {
+  "f1": 0.5259555048488306,
+  "precision": 0.620457604306864,
+  "recall": 0.45643564356435645,
+  "fold_taus": [
+   0.4444,
+   0.4444,
+   0.4444,
+   0.4444,
+   0.4444
+  ]
+ },
+ "tau": 0.4444,
+ "test_eval": {
+  "f1": 0.5256663376110562,
+  "precision": 0.6124209315698678,
+  "recall": 0.4604409857328145,
+  "wrong_real_drug_per_line": 0.37952846463484763
+ },
+ "test_paired_vs_baseline": "{\"images\": 700, \"bootstrap\": 10000, \"exact\": {\"f1_a\": [redacted] \"f1_b\": [redacted] \"diff_a_minus_b\": [redacted] \"diff_95ci\": [redacted] [redacted] \"p_two_sided\": 0.0001}, \"tolerant\": {\"f1_a\": [redacted] \"f1_b\": [redacted] \"diff_a_minus_b\": [redacted] \"diff_95ci\": [redacted] [redacted] \"p_two_sided\": 0.0001}}"
+}

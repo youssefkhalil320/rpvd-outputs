@@ -1,0 +1,7 @@
+{
+ "val_greedy_raw_accuracy": 0.3423076923076923,
+ "val_greedy_nearest_entry_accuracy": 0.8294871794871795,
+ "crops": 780,
+ "rule": "drop the dataset if raw greedy accuracy > 0.90",
+ "drop": false
+}

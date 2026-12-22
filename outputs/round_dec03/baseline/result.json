@@ -1,0 +1,13 @@
+{
+ "variant": "baseline",
+ "f1": 62.59,
+ "precision": 73.05,
+ "recall": 54.75,
+ "wrong_drug": 26.42,
+ "fold_choices": [
+  [
+   0.225,
+   0.6
+  ]
+ ]
+}

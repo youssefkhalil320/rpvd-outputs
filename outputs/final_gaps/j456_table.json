@@ -1,0 +1,569 @@
+[
+ {
+  "name": "J4 blank image",
+  "ref": "main",
+  "f1": 55.92,
+  "f1_ci": [
+   53.61,
+   58.16
+  ],
+  "precision": 64.63,
+  "recall": 49.29,
+  "wrong": 34.52,
+  "wrong_ci": [
+   32.07,
+   37.09
+  ],
+  "diff": -5.06,
+  "diff_ci": [
+   -6.3,
+   -3.88
+  ],
+  "p": 0.0001,
+  "wrong_diff": 6.29,
+  "wrong_diff_ci": [
+   4.71,
+   7.88
+  ]
+ },
+ {
+  "name": "J4 blank image",
+  "ref": "noverifier",
+  "f1": 55.92,
+  "f1_ci": [
+   53.61,
+   58.16
+  ],
+  "precision": 64.63,
+  "recall": 49.29,
+  "wrong": 34.52,
+  "wrong_ci": [
+   32.07,
+   37.09
+  ],
+  "diff": -0.26,
+  "diff_ci": [
+   -0.66,
+   0.11
+  ],
+  "p": 0.1814,
+  "wrong_diff": -0.58,
+  "wrong_diff_ci": [
+   -1.19,
+   0.01
+  ]
+ },
+ {
+  "name": "J4 trained without image",
+  "ref": "main",
+  "f1": 56.68,
+  "f1_ci": [
+   54.39,
+   58.89
+  ],
+  "precision": 67.08,
+  "recall": 49.07,
+  "wrong": 31.91,
+  "wrong_ci": [
+   29.44,
+   34.52
+  ],
+  "diff": -4.31,
+  "diff_ci": [
+   -5.51,
+   -3.16
+  ],
+  "p": 0.0001,
+  "wrong_diff": 3.68,
+  "wrong_diff_ci": [
+   2.22,
+   5.18
+  ]
+ },
+ {
+  "name": "J4 trained without image",
+  "ref": "noverifier",
+  "f1": 56.68,
+  "f1_ci": [
+   54.39,
+   58.89
+  ],
+  "precision": 67.08,
+  "recall": 49.07,
+  "wrong": 31.91,
+  "wrong_ci": [
+   29.44,
+   34.52
+  ],
+  "diff": 0.49,
+  "diff_ci": [
+   -0.37,
+   1.33
+  ],
+  "p": 0.2544,
+  "wrong_diff": -3.19,
+  "wrong_diff_ci": [
+   -4.37,
+   -2.02
+  ]
+ },
+ {
+  "name": "J4 no reader",
+  "ref": "main",
+  "f1": 43.54,
+  "f1_ci": [
+   41.37,
+   45.63
+  ],
+  "precision": 50.57,
+  "recall": 38.22,
+  "wrong": 46.8,
+  "wrong_ci": [
+   44.27,
+   49.27
+  ],
+  "diff": -17.45,
+  "diff_ci": [
+   -19.35,
+   -15.53
+  ],
+  "p": 0.0001,
+  "wrong_diff": 18.56,
+  "wrong_diff_ci": [
+   16.24,
+   20.92
+  ]
+ },
+ {
+  "name": "J5 trie rpvd8b beam 5",
+  "ref": "8b search",
+  "f1": 47.37,
+  "f1_ci": [
+   44.87,
+   49.78
+  ],
+  "precision": 48.68,
+  "recall": 46.13,
+  "wrong": 50.36,
+  "wrong_ci": [
+   47.61,
+   53.21
+  ],
+  "diff": -1.99,
+  "diff_ci": [
+   -3.8,
+   -0.23
+  ],
+  "p": 0.0292,
+  "wrong_diff": 1.72,
+  "wrong_diff_ci": [
+   -0.43,
+   4.02
+  ]
+ },
+ {
+  "name": "J5 trie rpvd8b beam 5",
+  "ref": "main",
+  "f1": 47.37,
+  "f1_ci": [
+   44.87,
+   49.78
+  ],
+  "precision": 48.68,
+  "recall": 46.13,
+  "wrong": 50.36,
+  "wrong_ci": [
+   47.61,
+   53.21
+  ],
+  "diff": -13.62,
+  "diff_ci": [
+   -15.53,
+   -11.75
+  ],
+  "p": 0.0001,
+  "wrong_diff": 22.13,
+  "wrong_diff_ci": [
+   19.68,
+   24.7
+  ]
+ },
+ {
+  "name": "J5 trie zs8b beam 5",
+  "ref": "zs8b search",
+  "f1": 20.67,
+  "f1_ci": [
+   18.18,
+   23.18
+  ],
+  "precision": 30.74,
+  "recall": 15.56,
+  "wrong": 61.06,
+  "wrong_ci": [
+   56.63,
+   65.23
+  ],
+  "diff": -17.01,
+  "diff_ci": [
+   -19.5,
+   -14.54
+  ],
+  "p": 0.0001,
+  "wrong_diff": 6.84,
+  "wrong_diff_ci": [
+   2.6,
+   10.97
+  ]
+ },
+ {
+  "name": "J5 retrieval rpvd8b (search)",
+  "ref": "8b search",
+  "f1": 50.03,
+  "f1_ci": [
+   47.73,
+   52.28
+  ],
+  "precision": 50.71,
+  "recall": 49.37,
+  "wrong": 48.05,
+  "wrong_ci": [
+   45.75,
+   50.41
+  ],
+  "diff": 0.67,
+  "diff_ci": [
+   0.32,
+   1.07
+  ],
+  "p": 0.0001,
+  "wrong_diff": -0.6,
+  "wrong_diff_ci": [
+   -0.99,
+   -0.24
+  ]
+ },
+ {
+  "name": "J5 retrieval zs8b (search)",
+  "ref": "zs8b search",
+  "f1": 38.19,
+  "f1_ci": [
+   35.66,
+   40.57
+  ],
+  "precision": 44.87,
+  "recall": 33.25,
+  "wrong": 53.38,
+  "wrong_ci": [
+   50.72,
+   56.1
+  ],
+  "diff": 0.52,
+  "diff_ci": [
+   0.15,
+   0.91
+  ],
+  "p": 0.0032,
+  "wrong_diff": -0.83,
+  "wrong_diff_ci": [
+   -1.51,
+   -0.31
+  ]
+ },
+ {
+  "name": "J5 retrieval gemma31b (search)",
+  "ref": "gemma31b search",
+  "f1": 52.1,
+  "f1_ci": [
+   49.7,
+   54.47
+  ],
+  "precision": 54.62,
+  "recall": 49.81,
+  "wrong": 44.1,
+  "wrong_ci": [
+   41.67,
+   46.54
+  ],
+  "diff": 1.1,
+  "diff_ci": [
+   0.56,
+   1.67
+  ],
+  "p": 0.0001,
+  "wrong_diff": -1.21,
+  "wrong_diff_ci": [
+   -1.83,
+   -0.63
+  ]
+ },
+ {
+  "name": "J6 levenshtein ours_8b_",
+  "ref": "8b search",
+  "f1": 46.91,
+  "f1_ci": [
+   44.59,
+   49.16
+  ],
+  "precision": 47.62,
+  "recall": 46.22,
+  "wrong": 51.54,
+  "wrong_ci": [
+   49.19,
+   53.89
+  ],
+  "diff": -2.46,
+  "diff_ci": [
+   -3.22,
+   -1.74
+  ],
+  "p": 0.0001,
+  "wrong_diff": 2.9,
+  "wrong_diff_ci": [
+   2.12,
+   3.7
+  ]
+ },
+ {
+  "name": "J6 char_ngram ours_8b_",
+  "ref": "8b search",
+  "f1": 40.72,
+  "f1_ci": [
+   38.51,
+   42.86
+  ],
+  "precision": 41.34,
+  "recall": 40.12,
+  "wrong": 57.15,
+  "wrong_ci": [
+   54.94,
+   59.42
+  ],
+  "diff": -8.64,
+  "diff_ci": [
+   -9.99,
+   -7.33
+  ],
+  "p": 0.0001,
+  "wrong_diff": 8.51,
+  "wrong_diff_ci": [
+   7.09,
+   9.97
+  ]
+ },
+ {
+  "name": "J6 sapbert ours_8b_",
+  "ref": "8b search",
+  "f1": 37.47,
+  "f1_ci": [
+   35.27,
+   39.65
+  ],
+  "precision": 38.04,
+  "recall": 36.92,
+  "wrong": 58.89,
+  "wrong_ci": [
+   56.69,
+   61.12
+  ],
+  "diff": -11.89,
+  "diff_ci": [
+   -13.45,
+   -10.4
+  ],
+  "p": 0.0001,
+  "wrong_diff": 10.24,
+  "wrong_diff_ci": [
+   8.64,
+   11.89
+  ]
+ },
+ {
+  "name": "J6 sapbert_xlmr ours_8b_",
+  "ref": "8b search",
+  "f1": 41.07,
+  "f1_ci": [
+   38.81,
+   43.26
+  ],
+  "precision": 41.69,
+  "recall": 40.47,
+  "wrong": 56.17,
+  "wrong_ci": [
+   53.89,
+   58.48
+  ],
+  "diff": -8.29,
+  "diff_ci": [
+   -9.7,
+   -6.89
+  ],
+  "p": 0.0001,
+  "wrong_diff": 7.53,
+  "wrong_diff_ci": [
+   6.02,
+   9.05
+  ]
+ },
+ {
+  "name": "J6 levenshtein zs_Qwen3",
+  "ref": "zs8b search",
+  "f1": 34.76,
+  "f1_ci": [
+   32.25,
+   37.19
+  ],
+  "precision": 40.59,
+  "recall": 30.39,
+  "wrong": 57.68,
+  "wrong_ci": [
+   54.93,
+   60.49
+  ],
+  "diff": -2.92,
+  "diff_ci": [
+   -3.91,
+   -1.95
+  ],
+  "p": 0.0001,
+  "wrong_diff": 3.46,
+  "wrong_diff_ci": [
+   2.25,
+   4.7
+  ]
+ },
+ {
+  "name": "J6 char_ngram zs_Qwen3",
+  "ref": "zs8b search",
+  "f1": 28.68,
+  "f1_ci": [
+   26.27,
+   31.0
+  ],
+  "precision": 33.49,
+  "recall": 25.08,
+  "wrong": 61.26,
+  "wrong_ci": [
+   58.64,
+   63.94
+  ],
+  "diff": -9.0,
+  "diff_ci": [
+   -10.58,
+   -7.42
+  ],
+  "p": 0.0001,
+  "wrong_diff": 7.04,
+  "wrong_diff_ci": [
+   5.07,
+   9.1
+  ]
+ },
+ {
+  "name": "J6 sapbert zs_Qwen3",
+  "ref": "zs8b search",
+  "f1": 22.65,
+  "f1_ci": [
+   20.46,
+   24.78
+  ],
+  "precision": 26.44,
+  "recall": 19.8,
+  "wrong": 71.77,
+  "wrong_ci": [
+   69.29,
+   74.26
+  ],
+  "diff": -15.03,
+  "diff_ci": [
+   -16.78,
+   -13.33
+  ],
+  "p": 0.0001,
+  "wrong_diff": 17.55,
+  "wrong_diff_ci": [
+   15.56,
+   19.63
+  ]
+ },
+ {
+  "name": "J6 sapbert_xlmr zs_Qwen3",
+  "ref": "zs8b search",
+  "f1": 26.4,
+  "f1_ci": [
+   24.02,
+   28.72
+  ],
+  "precision": 30.83,
+  "recall": 23.09,
+  "wrong": 67.32,
+  "wrong_ci": [
+   64.64,
+   69.99
+  ],
+  "diff": -11.27,
+  "diff_ci": [
+   -12.86,
+   -9.71
+  ],
+  "p": 0.0001,
+  "wrong_diff": 13.11,
+  "wrong_diff_ci": [
+   11.21,
+   15.09
+  ]
+ },
+ {
+  "name": "A4 2B seed 1",
+  "ref": "2b seed 42",
+  "f1": 60.06,
+  "f1_ci": [
+   57.83,
+   62.18
+  ],
+  "precision": 72.9,
+  "recall": 51.06,
+  "wrong": 25.74,
+  "wrong_ci": [
+   23.46,
+   28.12
+  ],
+  "diff": 0.24,
+  "diff_ci": [
+   -0.83,
+   1.31
+  ],
+  "p": 0.6554,
+  "wrong_diff": -2.58,
+  "wrong_diff_ci": [
+   -4.07,
+   -1.09
+  ]
+ },
+ {
+  "name": "A4 2B seed 2",
+  "ref": "2b seed 42",
+  "f1": 59.65,
+  "f1_ci": [
+   57.47,
+   61.74
+  ],
+  "precision": 69.55,
+  "recall": 52.23,
+  "wrong": 29.71,
+  "wrong_ci": [
+   27.48,
+   32.02
+  ],
+  "diff": -0.16,
+  "diff_ci": [
+   -1.25,
+   0.91
+  ],
+  "p": 0.7614,
+  "wrong_diff": 1.38,
+  "wrong_diff_ci": [
+   -0.07,
+   2.84
+  ]
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "pages": 300,
+ "a": {
+  "f1": 62.59,
+  "precision": 73.05,
+  "recall": 54.75,
+  "wrong_drug": 26.42,
+  "wrong_drug_recount": 26.42
+ },
+ "b": {
+  "f1": 62.59,
+  "precision": 73.05,
+  "recall": 54.75,
+  "wrong_drug": 26.42,
+  "wrong_drug_recount": 26.42
+ },
+ "f1_gain": 0.0,
+ "f1_gain_95ci": [
+  0.0,
+  0.0
+ ],
+ "f1_gain_one_sided_95_lower": 0.0,
+ "p_f1_gain_le_0": 1.0,
+ "wrong_drug_diff": 0.0,
+ "wrong_drug_diff_95ci": [
+  0.0,
+  0.0
+ ],
+ "p_wrong_drug_a_not_lower": 1.0,
+ "p_wrong_drug_a_not_higher": 1.0
+}

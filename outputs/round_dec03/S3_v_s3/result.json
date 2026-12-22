@@ -1,0 +1,32 @@
+{
+ "variant": "S3_v_s3",
+ "config": {
+  "verifier": "s3"
+ },
+ "f1": 63.14,
+ "precision": 73.14,
+ "recall": 55.54,
+ "wrong_drug": 26.47,
+ "fold_tau_switch": [
+  [
+   0.225,
+   0.8
+  ]
+ ],
+ "escape_picks": null,
+ "vs_incumbent": {
+  "d_f1": 0.55,
+  "d_f1_ci": [
+   -0.65,
+   1.75
+  ],
+  "p_f1_not_better": 0.1886,
+  "d_wrong": 0.05,
+  "d_wrong_ci": [
+   -1.39,
+   1.49
+  ],
+  "p_wrong_not_increased": 0.4735
+ },
+ "accepted": false
+}

@@ -1,0 +1,21 @@
+[
+ {
+  "epoch": 1,
+  "dev_raw/name_f1": 0.09014758675708018,
+  "dev_raw/name_recall": 0.11188118811881188,
+  "dev_raw/name_precision": 0.07548430193720775,
+  "dev_raw/name_tolerant_f1": 0.1810929397686478,
+  "dev_raw/name_corpus_cer": 0.46020524515393385,
+  "dev_raw/schema_validity": 0.9566666666666667,
+  "dev_raw/insertions": 676,
+  "dev_raw/omissions": 189,
+  "dev_pp/name_f1": 0.2749651648862053,
+  "dev_pp/name_recall": 0.29306930693069305,
+  "dev_pp/name_precision": 0.2589676290463692,
+  "dev_pp/name_tolerant_f1": 0.3214119832791454,
+  "dev_pp/name_corpus_cer": 0.4653363740022805,
+  "dev_pp/schema_validity": 0.9566666666666667,
+  "dev_pp/insertions": 396,
+  "dev_pp/omissions": 263
+ }
+]

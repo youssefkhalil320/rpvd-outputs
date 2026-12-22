@@ -1,0 +1,39 @@
+{
+ "model": "qwen3-vl-32b-thinking",
+ "pages": 300,
+ "errors": 9,
+ "overrun": 9,
+ "rerun16k_done": false,
+ "mean_generated_tokens": 2010,
+ "parse": {
+  "json": 291,
+  "salvaged": 0,
+  "failed": 9
+ },
+ "dev_raw_f1": 12.89,
+ "dev_search": {
+  "params": [
+   0.05,
+   0.1,
+   0.5,
+   0
+  ],
+  "f1": 32.87,
+  "precision": 34.26,
+  "recall": 31.58,
+  "wrong_drug": 63.27
+ },
+ "thinking_off_dev_f1_same_model": 36.7,
+ "thinking_delta_same_model": -3.83,
+ "vs_gemma4_31b_thinking_off": {
+  "ref_dev_f1": 50.88,
+  "gain": -18.01,
+  "gain_95ci": [
+   -21.25,
+   -14.74
+  ],
+  "p_one_sided_gain_le_0": 1.0
+ },
+ "gate_test_look": false,
+ "glm_trigger_delta_ge_3": false
+}

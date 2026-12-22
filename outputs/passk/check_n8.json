@@ -1,0 +1,45 @@
+{
+ "rl_T0.7_n8": {
+  "pages": 300,
+  "drugs": 1010,
+  "samples_per_page": 8,
+  "invalid_json_pct": 0.08,
+  "mean_lines_per_answer": 3.33,
+  "greedy_recall": {
+   "raw": 22.6,
+   "search": 49.7
+  },
+  "drug_pass_at_k": {
+   "raw": {
+    "1": 20.6,
+    "2": 24.4,
+    "4": 27.9,
+    "8": 31.5
+   },
+   "search": {
+    "1": 47.5,
+    "2": 53.9,
+    "4": 58.6,
+    "8": 62.1
+   }
+  },
+  "page_pass_at_k": {
+   "raw": {
+    "1": 4.6,
+    "2": 5.5,
+    "4": 6.0,
+    "8": 6.3
+   },
+   "search": {
+    "1": 16.2,
+    "2": 19.9,
+    "4": 23.5,
+    "8": 26.7
+   }
+  },
+  "never_read_right_pct": {
+   "raw": 68.5,
+   "search": 37.9
+  }
+ }
+}

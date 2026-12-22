@@ -1,0 +1,26 @@
+{
+ "gold_drugs": 1010,
+ "reference_coverage": 0.6267326732673267,
+ "systems": {
+  "setrl": {
+   "coverage": 0.6356435643564357,
+   "new": 36,
+   "lost": 27,
+   "net": 9
+  },
+  "tta": {
+   "coverage": 0.6425742574257426,
+   "new": 45,
+   "lost": 29,
+   "net": 16
+  }
+ },
+ "union": {
+  "new_any": 65,
+  "shared_new": 16,
+  "shared_share_of_smaller": 0.4444444444444444,
+  "pooled_coverage_upper": 0.691089108910891,
+  "rule": "all nets > 0 and shared share < 0.5",
+  "run_combination": true
+ }
+}

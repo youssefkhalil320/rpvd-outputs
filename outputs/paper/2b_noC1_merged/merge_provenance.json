@@ -1,0 +1,7 @@
+{
+ "base_model": "Qwen/Qwen3-VL-2B-Instruct",
+ "adapters": [],
+ "best_of": "outputs/paper/2b_noC1",
+ "selected": "outputs/paper/2b_noC1/dev_eval/epoch_2_adapter",
+ "dev_post_search_f1": 0.36166924265842343
+}

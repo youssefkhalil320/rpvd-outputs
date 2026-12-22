@@ -1,0 +1,59 @@
+{
+ "dev_cv": {
+  "f1": 0.5742120343839542,
+  "precision": 0.6816326530612244,
+  "recall": 0.49603960396039604,
+  "fold_choices": [
+   [
+    0.27499999999999997,
+    null
+   ],
+   [
+    0.22499999999999998,
+    null
+   ],
+   [
+    0.27499999999999997,
+    null
+   ],
+   [
+    0.37499999999999994,
+    null
+   ],
+   [
+    0.27499999999999997,
+    null
+   ]
+  ]
+ },
+ "dev_refit_in_sample_f1": 0.5903682719546742,
+ "tau": 0.27499999999999997,
+ "switch": null,
+ "weights": {
+  "support": 1.169,
+  "in_greedy": -0.034,
+  "snapped": 0.207,
+  "dist": -0.423,
+  "margin": 0.374,
+  "log_freq": 0.062,
+  "strength_match": 0.206,
+  "raw_agreement": -0.406,
+  "entry_agreement": 0.252,
+  "name_len": 0.234,
+  "page_slots": -0.141,
+  "support2": 0.001,
+  "support_x_dist": -0.05,
+  "rel_position": -0.019,
+  "v_top": -0.079,
+  "v_none": 0.106,
+  "v_chosen": 0.009,
+  "v_raw": -0.042
+ },
+ "test": {
+  "f1": 0.559234731420162,
+  "precision": 0.6462585034013606,
+  "recall": 0.49286640726329445,
+  "wrong_real_drug_per_line": 0.34523809523809523
+ },
+ "test_paired_vs_baseline": "{\"images\": 700, \"bootstrap\": 10000, \"exact\": {\"f1_a\": [redacted] \"f1_b\": [redacted] \"diff_a_minus_b\": [redacted] \"diff_95ci\": [redacted] [redacted] \"p_two_sided\": 0.0001}, \"tolerant\": {\"f1_a\": [redacted] \"f1_b\": [redacted] \"diff_a_minus_b\": [redacted] \"diff_95ci\": [redacted] [redacted] \"p_two_sided\": 0.0001}}"
+}

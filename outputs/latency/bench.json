@@ -1,0 +1,27 @@
+{
+ "pages": 30,
+ "gpu": "AMD Instinct MI210",
+ "reader": {
+  "greedy": {
+   "mean_s": 5.2,
+   "median_s": 2.41
+  },
+  "samples_8": {
+   "mean_s": 9.62,
+   "median_s": 5.03
+  },
+  "samples_16": {
+   "mean_s": 12.56,
+   "median_s": 8.68
+  },
+  "samples_32": {
+   "mean_s": 19.56,
+   "median_s": 16.04
+  }
+ },
+ "verifier": {
+  "mean_s": 3.46,
+  "median_s": 3.35,
+  "mean_slots": 11.9
+ }
+}

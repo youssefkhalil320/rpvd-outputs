@@ -1,0 +1,39 @@
+{
+ "model": "gemma-4-31B-it-thinking",
+ "pages": 300,
+ "errors": 1,
+ "overrun": 1,
+ "rerun16k_done": false,
+ "mean_generated_tokens": 2013,
+ "parse": {
+  "json": 299,
+  "salvaged": 0,
+  "failed": 1
+ },
+ "dev_raw_f1": 29.58,
+ "dev_search": {
+  "params": [
+   0.05,
+   0.1,
+   0.5,
+   0
+  ],
+  "f1": 49.65,
+  "precision": 49.6,
+  "recall": 49.7,
+  "wrong_drug": 49.6
+ },
+ "thinking_off_dev_f1_same_model": 50.9,
+ "thinking_delta_same_model": -1.25,
+ "vs_gemma4_31b_thinking_off": {
+  "ref_dev_f1": 50.88,
+  "gain": -1.23,
+  "gain_95ci": [
+   -3.21,
+   0.79
+  ],
+  "p_one_sided_gain_le_0": 0.8812
+ },
+ "gate_test_look": false,
+ "glm_trigger_delta_ge_3": false
+}

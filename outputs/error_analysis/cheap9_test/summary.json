@@ -1,0 +1,288 @@
+{
+ "score": {
+  "f1": 60.99,
+  "precision": 70.57,
+  "recall": 53.7,
+  "pred_lines": 1760,
+  "tp": 1242
+ },
+ "stages_pct_of_gold": {
+  "exact": [
+   1242,
+   53.7
+  ],
+  "not_in_list": [
+   272,
+   11.8
+  ],
+  "far_misread": [
+   235,
+   10.2
+  ],
+  "right_slot_dropped": [
+   191,
+   8.3
+  ],
+  "never_read": [
+   186,
+   8.0
+  ],
+  "candidate_not_chosen": [
+   179,
+   7.7
+  ],
+  "lost_after_keep": [
+   4,
+   0.2
+  ],
+  "search_miss": [
+   4,
+   0.2
+  ]
+ },
+ "f1_ceiling_if_fixed": {
+  "candidate_not_chosen": 68.2,
+  "far_misread": 69.9,
+  "not_in_list": 72.8,
+  "right_slot_dropped": 67.6,
+  "never_read": 67.1,
+  "lost_after_keep": 61.1,
+  "search_miss": 61.1
+ },
+ "candidate_not_chosen_sub": {
+  "verifier_none": 113,
+  "verifier_other_drug": 50,
+  "verifier_right_below_switch": 16
+ },
+ "outcome_by_stage": {
+  "candidate_not_chosen": {
+   "FUZZY": 82,
+   "OM": 97
+  },
+  "exact": {
+   "EXACT": 1242
+  },
+  "far_misread": {
+   "OM": 154,
+   "FUZZY": 81
+  },
+  "not_in_list": {
+   "FUZZY": 188,
+   "OM": 84
+  },
+  "right_slot_dropped": {
+   "OM": 168,
+   "FUZZY": 23
+  },
+  "never_read": {
+   "OM": 181,
+   "FUZZY": 5
+  },
+  "lost_after_keep": {
+   "OM": 3,
+   "FUZZY": 1
+  },
+  "search_miss": {
+   "OM": 3,
+   "FUZZY": 1
+  }
+ },
+ "support_of_dropped": {
+  "6": 8,
+  "1": 88,
+  "3": 23,
+  "2": 38,
+  "4": 17,
+  "5": 9,
+  "9": 3,
+  "7": 5
+ },
+ "by_bucket": {
+  "1-2x": {
+   "n": 521,
+   "recall": 61.0,
+   "stages": {
+    "right_slot_dropped": 66,
+    "candidate_not_chosen": 48,
+    "never_read": 35,
+    "far_misread": 34,
+    "not_in_list": 19,
+    "lost_after_keep": 1
+   }
+  },
+  "10x+": {
+   "n": 204,
+   "recall": 81.9,
+   "stages": {
+    "never_read": 21,
+    "far_misread": 8,
+    "right_slot_dropped": 6,
+    "candidate_not_chosen": 2
+   }
+  },
+  "3-9x": {
+   "n": 592,
+   "recall": 70.8,
+   "stages": {
+    "right_slot_dropped": 53,
+    "never_read": 43,
+    "far_misread": 41,
+    "candidate_not_chosen": 32,
+    "not_in_list": 3,
+    "lost_after_keep": 1
+   }
+  },
+  "unseen": {
+   "n": 996,
+   "recall": 33.9,
+   "stages": {
+    "not_in_list": 250,
+    "far_misread": 152,
+    "candidate_not_chosen": 97,
+    "never_read": 87,
+    "right_slot_dropped": 66,
+    "search_miss": 4,
+    "lost_after_keep": 2
+   }
+  }
+ },
+ "by_in_list": {
+  "False": {
+   "n": 459,
+   "recall": 5.2,
+   "stages": {
+    "not_in_list": 272,
+    "far_misread": 116,
+    "never_read": 43,
+    "right_slot_dropped": 4
+   }
+  },
+  "True": {
+   "n": 1854,
+   "recall": 65.7,
+   "stages": {
+    "right_slot_dropped": 187,
+    "candidate_not_chosen": 179,
+    "never_read": 143,
+    "far_misread": 119,
+    "lost_after_keep": 4,
+    "search_miss": 4
+   }
+  }
+ },
+ "by_redacted": {
+  "False": {
+   "n": 1166,
+   "recall": 56.6,
+   "stages": {
+    "not_in_list": 141,
+    "far_misread": 102,
+    "right_slot_dropped": 100,
+    "candidate_not_chosen": 79,
+    "never_read": 77,
+    "lost_after_keep": 4,
+    "search_miss": 3
+   }
+  },
+  "True": {
+   "n": 1147,
+   "recall": 50.7,
+   "stages": {
+    "far_misread": 133,
+    "not_in_list": 131,
+    "never_read": 109,
+    "candidate_not_chosen": 100,
+    "right_slot_dropped": 91,
+    "search_miss": 1
+   }
+  }
+ },
+ "by_source": {
+  "app_upload": {
+   "n": 583,
+   "recall": 58.1,
+   "stages": {
+    "not_in_list": 79,
+    "far_misread": 49,
+    "never_read": 41,
+    "right_slot_dropped": 40,
+    "candidate_not_chosen": 30,
+    "lost_after_keep": 3,
+    "search_miss": 2
+   }
+  },
+  "photo_upload": {
+   "n": 1730,
+   "recall": 52.2,
+   "stages": {
+    "not_in_list": 193,
+    "far_misread": 186,
+    "right_slot_dropped": 151,
+    "candidate_not_chosen": 149,
+    "never_read": 145,
+    "search_miss": 2,
+    "lost_after_keep": 1
+   }
+  }
+ },
+ "by_page_size": {
+  "1-2": {
+   "n": 367,
+   "recall": 52.0,
+   "stages": {
+    "not_in_list": 50,
+    "far_misread": 40,
+    "right_slot_dropped": 31,
+    "candidate_not_chosen": 31,
+    "never_read": 23,
+    "lost_after_keep": 1
+   }
+  },
+  "3-4": {
+   "n": 1172,
+   "recall": 53.8,
+   "stages": {
+    "not_in_list": 131,
+    "far_misread": 116,
+    "never_read": 102,
+    "candidate_not_chosen": 96,
+    "right_slot_dropped": 91,
+    "search_miss": 4,
+    "lost_after_keep": 1
+   }
+  },
+  "5-6": {
+   "n": 614,
+   "recall": 52.4,
+   "stages": {
+    "far_misread": 70,
+    "not_in_list": 63,
+    "right_slot_dropped": 62,
+    "never_read": 55,
+    "candidate_not_chosen": 42
+   }
+  },
+  "7+": {
+   "n": 160,
+   "recall": 61.2,
+   "stages": {
+    "not_in_list": 28,
+    "candidate_not_chosen": 10,
+    "far_misread": 9,
+    "right_slot_dropped": 7,
+    "never_read": 6,
+    "lost_after_keep": 2
+   }
+  }
+ },
+ "extra_lines": {
+  "total": 518,
+  "kinds": {
+   "FUZZY": 381,
+   "INS": 137
+  },
+  "ins_duplicate_of_gold": 1,
+  "ins_support_ge_7of9": 44,
+  "ins_real_list_drug": 137
+ }
+}

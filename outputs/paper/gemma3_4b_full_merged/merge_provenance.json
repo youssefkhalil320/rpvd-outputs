@@ -1,0 +1,7 @@
+{
+ "base_model": "google/gemma-3-4b-it",
+ "adapters": [],
+ "best_of": "outputs/paper/gemma3_4b_full",
+ "selected": "outputs/paper/gemma3_4b_full/dev_eval/epoch_4_adapter",
+ "dev_post_search_f1": 0.43193449334698053
+}

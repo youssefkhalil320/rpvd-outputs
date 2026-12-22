@@ -1,0 +1,21 @@
+[
+ {
+  "images_seen": 8,
+  "dev_raw/name_f1": 0.08671216378964272,
+  "dev_raw/name_recall": 0.10693069306930693,
+  "dev_raw/name_precision": 0.07292370020256583,
+  "dev_raw/name_tolerant_f1": 0.18787635487755922,
+  "dev_raw/name_corpus_cer": 0.4571265678449259,
+  "dev_raw/schema_validity": 0.95,
+  "dev_raw/insertions": 654,
+  "dev_raw/omissions": 183,
+  "dev_pp/name_f1": 0.27958993476234856,
+  "dev_pp/name_recall": 0.297029702970297,
+  "dev_pp/name_precision": 0.2640845070422535,
+  "dev_pp/name_tolerant_f1": 0.3252562907735322,
+  "dev_pp/name_corpus_cer": 0.45575826681870013,
+  "dev_pp/schema_validity": 0.95,
+  "dev_pp/insertions": 371,
+  "dev_pp/omissions": 245
+ }
+]

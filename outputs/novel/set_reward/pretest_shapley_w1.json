@@ -1,0 +1,12 @@
+{
+ "groups": 952,
+ "weight": 1.0,
+ "credit": "shapley",
+ "median_spearman": 0.8571428571428572,
+ "mean_spearman": 0.7665066026410565,
+ "advantage_sign_flips": 0.1251313025210084,
+ "best_sample_changed": 0.3949579831932773,
+ "answers_with_nonzero_marginal": 0.8148634453781513,
+ "max_spearman": 0.95,
+ "go": true
+}

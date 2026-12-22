@@ -1,0 +1,121 @@
+{
+ "incumbent": {
+  "name": "baseline",
+  "config": {
+   "verifier": "v1"
+  },
+  "csv": "outputs/round_dec03/baseline/dev_eval/per_medication.csv"
+ },
+ "looks": 4,
+ "log": [
+  {
+   "step": "S5",
+   "status": "below ceiling, not run: 4 crop-only dev drugs on 56 triggered pages (< 20); outputs/round_dec03/s5_ceiling.json"
+  },
+  {
+   "step": "S1",
+   "variant": "S1_escape_v1",
+   "config": {
+    "verifier": "v1",
+    "escape": true
+   },
+   "f1": 62.64,
+   "wrong_drug": 26.64,
+   "vs_incumbent": {
+    "d_f1": 0.05,
+    "d_f1_ci": [
+     -0.17,
+     0.32
+    ],
+    "p_f1_not_better": 0.3402,
+    "d_wrong": 0.22,
+    "d_wrong_ci": [
+     -0.07,
+     0.59
+    ],
+    "p_wrong_not_increased": 0.0964
+   },
+   "accepted": false
+  },
+  {
+   "step": "S2",
+   "variant": "S2_fc_v1",
+   "config": {
+    "verifier": "v1",
+    "fc": true
+   },
+   "f1": 63.07,
+   "wrong_drug": 26.4,
+   "vs_incumbent": {
+    "d_f1": 0.48,
+    "d_f1_ci": [
+     -0.52,
+     1.47
+    ],
+    "p_f1_not_better": 0.1701,
+    "d_wrong": -0.02,
+    "d_wrong_ci": [
+     -1.61,
+     1.53
+    ],
+    "p_wrong_not_increased": 0.5031
+   },
+   "accepted": false
+  },
+  {
+   "step": "S3",
+   "variant": "S3_v_s3",
+   "config": {
+    "verifier": "s3"
+   },
+   "f1": 63.14,
+   "wrong_drug": 26.47,
+   "vs_incumbent": {
+    "d_f1": 0.55,
+    "d_f1_ci": [
+     -0.65,
+     1.75
+    ],
+    "p_f1_not_better": 0.1886,
+    "d_wrong": 0.05,
+    "d_wrong_ci": [
+     -1.39,
+     1.49
+    ],
+    "p_wrong_not_increased": 0.4735
+   },
+   "accepted": false
+  },
+  {
+   "step": "S4",
+   "variant": "S4_crop_avg_v1",
+   "config": {
+    "verifier": "v1",
+    "crop_avg": true
+   },
+   "f1": 62.37,
+   "wrong_drug": 27.71,
+   "vs_incumbent": {
+    "d_f1": -0.22,
+    "d_f1_ci": [
+     -1.01,
+     0.58
+    ],
+    "p_f1_not_better": 0.7156,
+    "d_wrong": 1.29,
+    "d_wrong_ci": [
+     -0.13,
+     2.67
+    ],
+    "p_wrong_not_increased": 0.035
+   },
+   "accepted": false
+  }
+ ],
+ "gate": {
+  "recovered": 0,
+  "n0": 106,
+  "run_s3": true
+ },
+ "test": "no step accepted: no test look (pre-registered)"
+}

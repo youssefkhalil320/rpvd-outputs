@@ -1,0 +1,33 @@
+{
+ "variant": "S4_crop_avg_v1",
+ "config": {
+  "verifier": "v1",
+  "crop_avg": true
+ },
+ "f1": 62.37,
+ "precision": 71.78,
+ "recall": 55.15,
+ "wrong_drug": 27.71,
+ "fold_tau_switch": [
+  [
+   0.25,
+   0.6
+  ]
+ ],
+ "escape_picks": null,
+ "vs_incumbent": {
+  "d_f1": -0.22,
+  "d_f1_ci": [
+   -1.01,
+   0.58
+  ],
+  "p_f1_not_better": 0.7156,
+  "d_wrong": 1.29,
+  "d_wrong_ci": [
+   -0.13,
+   2.67
+  ],
+  "p_wrong_not_increased": 0.035
+ },
+ "accepted": false
+}

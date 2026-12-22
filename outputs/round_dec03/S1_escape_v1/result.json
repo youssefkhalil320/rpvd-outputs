@@ -1,0 +1,54 @@
+{
+ "variant": "S1_escape_v1",
+ "config": {
+  "verifier": "v1",
+  "escape": true
+ },
+ "f1": 62.64,
+ "precision": 72.83,
+ "recall": 54.95,
+ "wrong_drug": 26.64,
+ "fold_tau_switch": [
+  [
+   0.225,
+   0.6
+  ]
+ ],
+ "escape_picks": [
+  [
+   9,
+   0.15
+  ],
+  [
+   6,
+   0.3
+  ],
+  [
+   9,
+   0.2
+  ],
+  [
+   9,
+   0.15
+  ],
+  [
+   9,
+   0.15
+  ]
+ ],
+ "vs_incumbent": {
+  "d_f1": 0.05,
+  "d_f1_ci": [
+   -0.17,
+   0.32
+  ],
+  "p_f1_not_better": 0.3402,
+  "d_wrong": 0.22,
+  "d_wrong_ci": [
+   -0.07,
+   0.59
+  ],
+  "p_wrong_not_increased": 0.0964
+ },
+ "accepted": false
+}

@@ -1,0 +1,283 @@
+{
+ "gold_drugs": 2313,
+ "outcome": {
+  "EXACT": {
+   "n": 1037,
+   "pct": 44.8
+  },
+  "OM": {
+   "n": 774,
+   "pct": 33.5
+  },
+  "FUZZY": {
+   "n": 502,
+   "pct": 21.7
+  }
+ },
+ "cause": {
+  "correct": {
+   "n": 1037,
+   "pct": 44.8
+  },
+  "voting_dropped": {
+   "n": 331,
+   "pct": 14.3
+  },
+  "far_misread": {
+   "n": 289,
+   "pct": 12.5
+  },
+  "never_read": {
+   "n": 196,
+   "pct": 8.5
+  },
+  "search_ranking": {
+   "n": 195,
+   "pct": 8.4
+  },
+  "not_in_lexicon": {
+   "n": 179,
+   "pct": 7.7
+  },
+  "search_broke": {
+   "n": 86,
+   "pct": 3.7
+  }
+ },
+ "cause_by_outcome": {
+  "FUZZY": {
+   "not_in_lexicon": {
+    "n": 138,
+    "pct": 27.5
+   },
+   "far_misread": {
+    "n": 103,
+    "pct": 20.5
+   },
+   "search_ranking": {
+    "n": 98,
+    "pct": 19.5
+   },
+   "voting_dropped": {
+    "n": 84,
+    "pct": 16.7
+   },
+   "search_broke": {
+    "n": 67,
+    "pct": 13.3
+   },
+   "never_read": {
+    "n": 12,
+    "pct": 2.4
+   }
+  },
+  "OM": {
+   "voting_dropped": {
+    "n": 247,
+    "pct": 31.9
+   },
+   "far_misread": {
+    "n": 186,
+    "pct": 24.0
+   },
+   "never_read": {
+    "n": 184,
+    "pct": 23.8
+   },
+   "search_ranking": {
+    "n": 97,
+    "pct": 12.5
+   },
+   "not_in_lexicon": {
+    "n": 41,
+    "pct": 5.3
+   },
+   "search_broke": {
+    "n": 19,
+    "pct": 2.5
+   }
+  }
+ },
+ "voting_dropped_support": {
+  "1": 102,
+  "3": 79,
+  "7": 6,
+  "2": 85,
+  "4": 20,
+  "6": 9,
+  "9": 12,
+  "5": 13,
+  "8": 5
+ },
+ "search_ranking_rank": {
+  "5": 15,
+  "19": 1,
+  "11": 2,
+  "7": 7,
+  "2": 70,
+  "3": 31,
+  "13": 2,
+  "4": 22,
+  "9": 9,
+  "10": 3,
+  "12": 5,
+  "6": 13,
+  "14": 1,
+  "1": 4,
+  "15": 2,
+  "24": 2,
+  "8": 4,
+  "16": 1,
+  "18": 1
+ },
+ "extra_lines": {
+  "n": 731,
+  "type": {
+   "wrong_name": {
+    "n": 502,
+    "pct": 68.7
+   },
+   "inserted": {
+    "n": 229,
+    "pct": 31.3
+   }
+  },
+  "kind": {
+   "real_drug": {
+    "n": 721,
+    "pct": 98.6
+   },
+   "non_drug_or_unknown": {
+    "n": 10,
+    "pct": 1.4
+   }
+  },
+  "support": {
+   "4": 198,
+   "5": 143,
+   "6": 105,
+   "7": 77,
+   "8": 80,
+   "9": 128
+  }
+ },
+ "slices": {
+  "seen_in_train": {
+   "1-2": {
+    "n": 522,
+    "exact_pct": 48.1,
+    "missed_pct": 32.8
+   },
+   "3+": {
+    "n": 796,
+    "exact_pct": 60.9,
+    "missed_pct": 30.7
+   },
+   "unseen": {
+    "n": 995,
+    "exact_pct": 30.3,
+    "missed_pct": 36.1
+   }
+  },
+  "in_lexicon": {
+   "false": {
+    "n": 494,
+    "exact_pct": 6.1,
+    "missed_pct": 38.1
+   },
+   "true": {
+    "n": 1819,
+    "exact_pct": 55.4,
+    "missed_pct": 32.2
+   }
+  },
+  "position": {
+   "0": {
+    "n": 700,
+    "exact_pct": 45.4,
+    "missed_pct": 33.4
+   },
+   "1": {
+    "n": 611,
+    "exact_pct": 42.4,
+    "missed_pct": 35.2
+   },
+   "2": {
+    "n": 472,
+    "exact_pct": 46.6,
+    "missed_pct": 30.7
+   },
+   "3": {
+    "n": 304,
+    "exact_pct": 47.0,
+    "missed_pct": 34.5
+   },
+   "4": {
+    "n": 137,
+    "exact_pct": 40.9,
+    "missed_pct": 38.7
+   },
+   "5+": {
+    "n": 89,
+    "exact_pct": 46.1,
+    "missed_pct": 24.7
+   }
+  },
+  "page_drugs": {
+   "1": {
+    "n": 89,
+    "exact_pct": 33.7,
+    "missed_pct": 40.4
+   },
+   "2-3": {
+    "n": 782,
+    "exact_pct": 43.7,
+    "missed_pct": 34.5
+   },
+   "4-5": {
+    "n": 1078,
+    "exact_pct": 45.8,
+    "missed_pct": 33.5
+   },
+   "6+": {
+    "n": 364,
+    "exact_pct": 47.0,
+    "missed_pct": 29.4
+   }
+  },
+  "name_len": {
+   "10+": {
+    "n": 654,
+    "exact_pct": 36.1,
+    "missed_pct": 32.9
+   },
+   "6-9": {
+    "n": 1504,
+    "exact_pct": 49.4,
+    "missed_pct": 31.9
+   },
+   "<=5": {
+    "n": 155,
+    "exact_pct": 37.4,
+    "missed_pct": 51.0
+   }
+  },
+  "model_lines_vs_gold": {
+   "fewer": {
+    "n": 325,
+    "exact_pct": 29.8,
+    "missed_pct": 55.1
+   },
+   "more": {
+    "n": 206,
+    "exact_pct": 39.8,
+    "missed_pct": 33.5
+   },
+   "same": {
+    "n": 1782,
+    "exact_pct": 48.1,
+    "missed_pct": 29.5
+   }
+  }
+ }
+}

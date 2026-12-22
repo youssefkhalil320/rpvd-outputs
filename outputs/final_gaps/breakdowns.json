@@ -1,0 +1,163 @@
+{
+ "recall": {
+  "list|in list": {
+   "n": 1853,
+   "RPVD-8B alone": 59.4,
+   "RPVD-8B+stage": 65.7,
+   "RPVD-2B+stage": 64.1,
+   "Gemma4-31B": 59.7,
+   "Gemma4-31B+stage": 60.0,
+   "Haiku+stage": 65.6,
+   "Opus": 76.3,
+   "Gemini": 74.5,
+   "Astra": 82.8,
+   "Astra+stage": 81.4
+  },
+  "list|not in list": {
+   "n": 460,
+   "RPVD-8B alone": 5.2,
+   "RPVD-8B+stage": 5.2,
+   "RPVD-2B+stage": 3.9,
+   "Gemma4-31B": 4.6,
+   "Gemma4-31B+stage": 5.2,
+   "Haiku+stage": 5.7,
+   "Opus": 7.6,
+   "Gemini": 7.0,
+   "Astra": 10.9,
+   "Astra+stage": 7.4
+  },
+  "train frequency|0": {
+   "n": 996,
+   "RPVD-8B alone": 30.4,
+   "RPVD-8B+stage": 33.9,
+   "RPVD-2B+stage": 32.3,
+   "Gemma4-31B": 32.5,
+   "Gemma4-31B+stage": 29.3,
+   "Haiku+stage": 33.4,
+   "Opus": 43.3,
+   "Gemini": 40.7,
+   "Astra": 46.3,
+   "Astra+stage": 43.7
+  },
+  "train frequency|1-2": {
+   "n": 521,
+   "RPVD-8B alone": 55.9,
+   "RPVD-8B+stage": 61.0,
+   "RPVD-2B+stage": 58.0,
+   "Gemma4-31B": 59.1,
+   "Gemma4-31B+stage": 57.0,
+   "Haiku+stage": 60.5,
+   "Opus": 70.6,
+   "Gemini": 73.5,
+   "Astra": 79.1,
+   "Astra+stage": 77.4
+  },
+  "train frequency|10+": {
+   "n": 204,
+   "RPVD-8B alone": 72.5,
+   "RPVD-8B+stage": 81.9,
+   "RPVD-2B+stage": 77.9,
+   "Gemma4-31B": 66.2,
+   "Gemma4-31B+stage": 74.0,
+   "Haiku+stage": 78.4,
+   "Opus": 84.3,
+   "Gemini": 81.4,
+   "Astra": 91.2,
+   "Astra+stage": 89.2
+  },
+  "train frequency|3-9": {
+   "n": 592,
+   "RPVD-8B alone": 64.7,
+   "RPVD-8B+stage": 70.8,
+   "RPVD-2B+stage": 71.3,
+   "Gemma4-31B": 61.0,
+   "Gemma4-31B+stage": 66.7,
+   "Haiku+stage": 73.1,
+   "Opus": 80.6,
+   "Gemini": 77.5,
+   "Astra": 88.9,
+   "Astra+stage": 88.2
+  },
+  "nearest other list name (in-list gold)|edit 1": {
+   "n": 378,
+   "RPVD-8B alone": 50.8,
+   "RPVD-8B+stage": 55.8,
+   "RPVD-2B+stage": 53.7,
+   "Gemma4-31B": 50.3,
+   "Gemma4-31B+stage": 51.3,
+   "Haiku+stage": 56.9,
+   "Opus": 70.1,
+   "Gemini": 67.7,
+   "Astra": 76.7,
+   "Astra+stage": 74.9
+  },
+  "nearest other list name (in-list gold)|edit 2": {
+   "n": 684,
+   "RPVD-8B alone": 62.4,
+   "RPVD-8B+stage": 68.0,
+   "RPVD-2B+stage": 66.5,
+   "Gemma4-31B": 64.0,
+   "Gemma4-31B+stage": 63.7,
+   "Haiku+stage": 67.3,
+   "Opus": 80.0,
+   "Gemini": 77.6,
+   "Astra": 87.1,
+   "Astra+stage": 86.0
+  },
+  "nearest other list name (in-list gold)|edit 3+": {
+   "n": 791,
+   "RPVD-8B alone": 60.9,
+   "RPVD-8B+stage": 68.5,
+   "RPVD-2B+stage": 66.9,
+   "Gemma4-31B": 60.6,
+   "Gemma4-31B+stage": 60.8,
+   "Haiku+stage": 68.3,
+   "Opus": 76.0,
+   "Gemini": 75.1,
+   "Astra": 82.0,
+   "Astra+stage": 80.5
+  }
+ },
+ "lookalike": {
+  "RPVD-8B alone": {
+   "paired wrong lines": 741,
+   "within 2 edits of gold": 218
+  },
+  "RPVD-8B+stage": {
+   "paired wrong lines": 381,
+   "within 2 edits of gold": 195
+  },
+  "RPVD-2B+stage": {
+   "paired wrong lines": 357,
+   "within 2 edits of gold": 194
+  },
+  "Gemma4-31B": {
+   "paired wrong lines": 678,
+   "within 2 edits of gold": 231
+  },
+  "Gemma4-31B+stage": {
+   "paired wrong lines": 324,
+   "within 2 edits of gold": 186
+  },
+  "Haiku+stage": {
+   "paired wrong lines": 360,
+   "within 2 edits of gold": 204
+  },
+  "Opus": {
+   "paired wrong lines": 652,
+   "within 2 edits of gold": 290
+  },
+  "Gemini": {
+   "paired wrong lines": 697,
+   "within 2 edits of gold": 289
+  },
+  "Astra": {
+   "paired wrong lines": 585,
+   "within 2 edits of gold": 311
+  },
+  "Astra+stage": {
+   "paired wrong lines": 394,
+   "within 2 edits of gold": 248
+  }
+ }
+}

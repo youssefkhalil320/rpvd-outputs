@@ -1,0 +1,42 @@
+{
+ "wrong_lines": {
+  "n": 518,
+  "available": {
+   "n": 34,
+   "share": 0.066
+  },
+  "invented": {
+   "n": 137,
+   "share": 0.264
+  },
+  "near_neighbour": {
+   "n": 14,
+   "share": 0.027
+  },
+  "not_in_list": {
+   "n": 280,
+   "share": 0.541
+  },
+  "other": {
+   "n": 53,
+   "share": 0.102
+  },
+  "arabic": 0.0
+ },
+ "missed_gold": {
+  "n": 690,
+  "available": {
+   "n": 138,
+   "share": 0.2
+  },
+  "never_read": {
+   "n": 286,
+   "share": 0.414
+  },
+  "not_in_list": {
+   "n": 266,
+   "share": 0.386
+  },
+  "arabic": 0.0
+ }
+}

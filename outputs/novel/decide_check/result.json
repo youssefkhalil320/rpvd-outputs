@@ -1,0 +1,66 @@
+{
+ "extra_features": [],
+ "router_raw_label_rate": 0.12611464968152866,
+ "modes": {
+  "base": {
+   "dev_cv": {
+    "f1": 0.6259196378041879,
+    "precision": 0.7305151915455746,
+    "recall": 0.5475247524752476,
+    "fold_choices": [
+     {
+      "tau": 0.19999999999999998,
+      "switch": 0.7,
+      "delta": null,
+      "c": null
+     },
+     {
+      "tau": 0.22499999999999998,
+      "switch": 0.6,
+      "delta": null,
+      "c": null
+     },
+     {
+      "tau": 0.22499999999999998,
+      "switch": 0.6,
+      "delta": null,
+      "c": null
+     },
+     {
+      "tau": 0.19999999999999998,
+      "switch": 0.7,
+      "delta": null,
+      "c": null
+     },
+     {
+      "tau": 0.24999999999999997,
+      "switch": 0.6,
+      "delta": null,
+      "c": null
+     }
+    ]
+   },
+   "settings": {
+    "tau": 0.22499999999999998,
+    "switch": 0.6,
+    "delta": null,
+    "c": null
+   },
+   "test": {
+    "f1": 0.6098698747851706,
+    "precision": 0.7056818181818182,
+    "recall": 0.5369649805447471,
+    "wrong_real_drug_per_line": 0.28238636363636366
+   },
+   "paired_vs_baseline": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0
+   }
+  }
+ },
+ "dev_best_mode": "base"
+}
