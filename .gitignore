@@ -1,0 +1,11 @@
+# Created locally from the gated dataset or by the pipeline; never commit.
+images/
+normalized_gold_v1/merged_normalized_gold_annotations.json
+normalized_gold_v1/dev_v2_annotations.json
+normalized_gold_v1/test_v2_annotations.json
+normalized_gold_v3_corrected/
+logs/
+data/line_crops_train*.jsonl
+data/extra_*.jsonl
+__pycache__/
+.env

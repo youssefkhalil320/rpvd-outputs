@@ -1,0 +1,324 @@
+{
+ "note": "Images that must not be in the v2 test split: source images of SynthPresV2 handwriting writers and of the search engine's 150 manual cases (target name appears in <=3 gold images).",
+ "images": {
+  "20260705_144814_394309_3d5c05ec-47ed-4d9a-ac83-3a507e31f9b2": [
+   "manual_case MANUAL-085 target EVASTIN"
+  ],
+  "20260705_160026_210471_25c5101e-351e-4e81-a2ae-f4d48cf4c666": [
+   "manual_case MANUAL-091 target CHARTOREG"
+  ],
+  "20260705_183131_384503_3e7f03c1-ac61-4b33-9a81-571be462878c": [
+   "manual_case MANUAL-097 target SELECTIVAL"
+  ],
+  "20260705_184302_143890_a27e2337-5e53-42b5-ad70-87d716c912f9": [
+   "manual_case MANUAL-098 target MARINOCOND"
+  ],
+  "20260705_185351_266760_d60524d8-9d4e-495c-9cef-78f6b28abbdc": [
+   "manual_case MANUAL-099 target FLUMOX"
+  ],
+  "20260705_185750_069049_c3c60d9c-f2ba-46bc-9609-0c41f994214a": [
+   "manual_case MANUAL-101 target NITZODE"
+  ],
+  "20260706_112553_874167_5c55c166-a8e0-4ab6-ab24-e588e2358f74": [
+   "manual_case MANUAL-104 target URICOL"
+  ],
+  "20260706_135540_722182_79295253-7c30-4311-bc48-2f8001c31590": [
+   "manual_case MANUAL-105 target ELIQUAS"
+  ],
+  "20260706_143829_489494_0c12b820-da24-4605-9c3f-171f6009cc2a": [
+   "manual_case MANUAL-107 target MEGAFEN N"
+  ],
+  "20260706_180551_826543_fb6271bb-94c4-4ce6-8d29-0682a98082c6": [
+   "manual_case MANUAL-108 target BLENDIBONE"
+  ],
+  "20260706_182326_846461_bbdb6f57-13a5-4be8-9810-35f42d144ee6": [
+   "manual_case MANUAL-130 target OPTADEROL D3"
+  ],
+  "20260706_195353_685459_7d86c687-85d7-4a4f-8283-e1998145a06d": [
+   "manual_case MANUAL-113 target POTARINO"
+  ],
+  "20260707_101908_994729_38249be7-f430-4cfc-9958-596c4ab860d5": [
+   "manual_case MANUAL-115 target IMUTREXATE"
+  ],
+  "20260707_103941_335617_0cc9855d-7e9e-4699-bb97-f85541a8f4db": [
+   "manual_case MANUAL-116 target LOXARAF"
+  ],
+  "20260707_152807_340777_7473e93f-707e-4b6e-9ea3-df6ee19a07c0": [
+   "manual_case MANUAL-120 target DUGOFOLA"
+  ],
+  "20260708_203014_446109_7de242cb-6c55-421a-820d-0c7b8c74bb7d": [
+   "manual_case MANUAL-108 target BLENDIBONE"
+  ],
+  "20260708_222303_514757_WhatsApp_Image_2026-07-09_at_12.33.19_AM_2": [
+   "manual_case MANUAL-134 target DOXYCOST"
+  ],
+  "20260708_233928_253689_22eec60f-6574-48fe-88b0-41e3a75562b4": [
+   "manual_case MANUAL-129 target FIXLITE SENSITIVE"
+  ],
+  "20260708_234512_337404_0eb5b87d-fecf-475c-b041-00970dd1e011": [
+   "manual_case MANUAL-130 target OPTADEROL D3"
+  ],
+  "20260708_235844_230469_b0a4ce6e-fc90-4725-a7b2-81099770aa7e": [
+   "manual_case MANUAL-133 target FERRODUONAL"
+  ],
+  "20260709_224403_392468_1000402492": [
+   "manual_case MANUAL-036 target MOXAVIDEX"
+  ],
+  "20260710_161049_972761_1000402787": [
+   "manual_case MANUAL-003 target COUGHSED"
+  ],
+  "20260710_172450_122055_c756de68-fb1d-4c7c-864c-bd4150314120": [
+   "manual_case MANUAL-134 target DOXYCOST"
+  ],
+  "20260710_172951_231194_fccf66d8-b094-435e-9158-b8590b6081b8": [
+   "manual_case MANUAL-139 target OROVEX"
+  ],
+  "20260710_191701_692177_9302ac12-8212-4d80-91b5-cd8865723dde": [
+   "manual_case MANUAL-135 target TRYPSICAN"
+  ],
+  "20260710_192317_895153_f24f5cc9-ef23-4dc6-b31d-c16345881c2b": [
+   "manual_case MANUAL-063 target TEGRATOL",
+   "manual_case MANUAL-064 target TEGRATOL",
+   "manual_case MANUAL-137 target LUSTRAL"
+  ],
+  "20260710_193655_589389_556296ac-bad4-4f14-8cea-5486cf76cb01": [
+   "manual_case MANUAL-139 target OROVEX"
+  ],
+  "20260710_224247_687568_7ab6962c-8bba-471c-8142-aa9a2c292bf6": [
+   "manual_case MANUAL-143 target COGENTAL",
+   "manual_case MANUAL-144 target DEPAKOTE CR"
+  ],
+  "20260710_224436_698400_050515a2-06ab-41f6-8059-a299d75e63fb": [
+   "manual_case MANUAL-145 target BISPYLLER"
+  ],
+  "20260710_225019_061725_25abd6dd-7fac-4044-a1c9-ccc52b6c2f54": [
+   "manual_case MANUAL-146 target BONEPERO"
+  ],
+  "20260710_225351_199916_ee04ce85-0dd9-49f3-a29a-0ca03e5c806e": [
+   "manual_case MANUAL-147 target FAVERIN"
+  ],
+  "20260710_225904_484742_3a3ac68d-360f-4e25-ba91-5189132b30d7": [
+   "manual_case MANUAL-148 target ROSITA"
+  ],
+  "20260711_083202_599940_159742f6-dd3e-42ac-b54d-9c06966a879f": [
+   "manual_case MANUAL-137 target LUSTRAL"
+  ],
+  "20260711_120701_783109_a27bf354-9153-4522-b966-bdc73aac95c9": [
+   "manual_case MANUAL-099 target FLUMOX"
+  ],
+  "20260711_235315_150677_ca2df6a0-0899-4c24-8938-d9dd3e417d7b": [
+   "manual_case MANUAL-133 target FERRODUONAL"
+  ],
+  "20260712_175901_813479_1000399219": [
+   "manual_case MANUAL-052 target COLOVATIL"
+  ],
+  "20260713_131632_976344_5954083278522355127": [
+   "manual_case MANUAL-078 target BETACOR"
+  ],
+  "20260713_153810_934797_aad13381-b2e4-408c-a5fe-56aa06b9c19c": [
+   "manual_case MANUAL-137 target LUSTRAL"
+  ],
+  "photo_20251112_162742_id710475_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-046 target VOMIFRATON"
+  ],
+  "photo_20251112_172316_id710535_corrected": [
+   "manual_case MANUAL-046 target VOMIFRATON"
+  ],
+  "photo_20251113_091320_id710805_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-036 target MOXAVIDEX",
+   "manual_case MANUAL-037 target CODILAR"
+  ],
+  "photo_20251113_115834_id710872_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-009 target LEVOHISTAMIN"
+  ],
+  "photo_20251113_144846_id710978_corrected": [
+   "manual_case MANUAL-047 target AWADIST"
+  ],
+  "photo_20251115_104444_id711763_corrected": [
+   "manual_case MANUAL-014 target HEALIOREPTIC",
+   "manual_case MANUAL-015 target COLOXAIN D",
+   "synthetic handwriting writer (validation)"
+  ],
+  "photo_20251115_170848_id712032_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-019 target DEXAZONE",
+   "synthetic handwriting writer (test)"
+  ],
+  "photo_20251116_184614_id712657_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-038 target DUNCEF"
+  ],
+  "photo_20251117_173249_id713124_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-049 target KETOSTERIL",
+   "manual_case MANUAL-050 target KETOSTERIL"
+  ],
+  "photo_20251117_213009_id713319_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-019 target DEXAZONE"
+  ],
+  "photo_20251119_095924_id714134_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-020 target OCTATROM"
+  ],
+  "photo_20251119_210416_id714588_corrected": [
+   "manual_case MANUAL-023 target MIXMAZIL"
+  ],
+  "photo_20251120_090131_id714705_corrected": [
+   "manual_case MANUAL-084 target FLOXAMO"
+  ],
+  "photo_20251120_152804_id714923_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-024 target PURESMINE",
+   "manual_case MANUAL-025 target IBIACTO"
+  ],
+  "photo_20251120_160744_id714965_corrected": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251121_115852_id715532_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-026 target SALINE"
+  ],
+  "photo_20251121_140018_id715589_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-072 target KETOLGIN"
+  ],
+  "photo_20251121_155416_id715649_corrected": [
+   "manual_case MANUAL-099 target FLUMOX"
+  ],
+  "photo_20251123_102657_id716615_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-029 target BRONCHOLIN"
+  ],
+  "photo_20251123_164708_id716924_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-043 target TAREG"
+  ],
+  "photo_20251123_190200_id717058_corrected": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251124_122903_id717360_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-032 target FLOPADEX"
+  ],
+  "photo_20251125_164110_id718074_corrected": [
+   "manual_case MANUAL-076 target BILINO",
+   "manual_case MANUAL-077 target BILINO"
+  ],
+  "photo_20251126_121345_id718436_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-078 target BETACOR"
+  ],
+  "photo_20251126_143758_id718526_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-113 target POTARINO"
+  ],
+  "photo_20251126_160316_id718584_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-003 target COUGHSED"
+  ],
+  "photo_20251126_191535_id718798_corrected": [
+   "manual_case MANUAL-079 target VONOPRAZA"
+  ],
+  "photo_20251127_153324_id719224_corrected": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251129_150908_id720157_corrected_surya_name_keyword_tiles_bbox": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251130_111401_id720621_corrected": [
+   "manual_case MANUAL-135 target TRYPSICAN"
+  ],
+  "photo_20251130_171102_id720811_corrected": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251202_204643_id722299_corrected_surya_name_keyword_tiles_bbox": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251203_110606_id722560_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-148 target ROSITA"
+  ],
+  "photo_20251204_113852_id723131_corrected": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251206_182402_id724357_corrected": [
+   "manual_case MANUAL-069 target ECOLLA"
+  ],
+  "photo_20251207_173017_id724817_corrected": [
+   "synthetic handwriting writer (train)"
+  ],
+  "photo_20251212_112542_id727017_corrected": [
+   "manual_case MANUAL-083 target DECAFORTIS"
+  ],
+  "photo_20251225_201209_id734615_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-066 target CONISTOVA"
+  ],
+  "photo_20251228_083507_id735564_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-037 target CODILAR"
+  ],
+  "photo_20260103_200118_id738774_corrected": [
+   "manual_case MANUAL-133 target FERRODUONAL"
+  ],
+  "photo_20260109_135107_id741605_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-104 target URICOL"
+  ],
+  "photo_20260124_212530_id748827_corrected": [
+   "manual_case MANUAL-085 target EVASTIN"
+  ],
+  "photo_20260126_175600_id749809_corrected": [
+   "manual_case MANUAL-139 target OROVEX"
+  ],
+  "photo_20260129_193834_id751487_corrected": [
+   "manual_case MANUAL-085 target EVASTIN"
+  ],
+  "photo_20260201_192112_id752942_corrected": [
+   "manual_case MANUAL-003 target COUGHSED"
+  ],
+  "photo_20260202_193213_id753501_corrected": [
+   "manual_case MANUAL-052 target COLOVATIL"
+  ],
+  "photo_20260203_181426_id753949_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-018 target NEBULA"
+  ],
+  "photo_20260203_181847_id753958_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-052 target COLOVATIL"
+  ],
+  "photo_20260204_141255_id754373_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-053 target FITO"
+  ],
+  "photo_20260208_083731_id756103_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-058 target BIOTICAFLOX"
+  ],
+  "photo_20260213_155253_id759439_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-063 target TEGRATOL",
+   "manual_case MANUAL-064 target TEGRATOL"
+  ],
+  "photo_20260216_104702_id760864_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-065 target DEVITON"
+  ],
+  "photo_20260216_202029_id761203_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-066 target CONISTOVA",
+   "manual_case MANUAL-067 target DIGESTOZYME",
+   "manual_case MANUAL-068 target LUBICONT"
+  ],
+  "photo_20260216_204322_id761224_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-066 target CONISTOVA",
+   "manual_case MANUAL-067 target DIGESTOZYME",
+   "manual_case MANUAL-068 target LUBICONT"
+  ],
+  "photo_20260218_085040_id761955_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-069 target ECOLLA"
+  ],
+  "photo_20260218_171019_id762196_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-071 target NORMO TEARS"
+  ],
+  "photo_20260304_143655_id768150_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-037 target CODILAR"
+  ],
+  "photo_20260313_090652_id771297_corrected": [
+   "manual_case MANUAL-134 target DOXYCOST"
+  ],
+  "photo_20260322_142144_id773702_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-063 target TEGRATOL",
+   "manual_case MANUAL-064 target TEGRATOL"
+  ],
+  "photo_20260326_212817_id775066_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-021 target REVANOGLOW"
+  ],
+  "photo_20260331_123248_id776684_corrected": [
+   "manual_case MANUAL-032 target FLOPADEX"
+  ],
+  "photo_20260403_184944_id777843_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-103 target MELLITOFIX"
+  ],
+  "photo_20260429_193800_id789431_corrected_surya_name_keyword_tiles_bbox": [
+   "manual_case MANUAL-091 target CHARTOREG"
+  ]
+ }
+}

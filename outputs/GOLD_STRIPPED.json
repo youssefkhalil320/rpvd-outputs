@@ -1,0 +1,4358 @@
+{
+ "ablate_decide/c3_verifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "ablate_decide/c3_vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "ablate_decide/cheap9_lr_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "ablate_decide/cheap9_verifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "ablate_decide/cheap9_vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "cheap9/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "cheap9/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "cheap9/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "cheap9/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "cheap9/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7193
+ },
+ "closed_models/haiku9/r0_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r0_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/haiku9/r1_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r1_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/haiku9/r2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/haiku9/r3_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r3_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/haiku9/r4_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r4_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/haiku9/r5_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r5_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/haiku9/r6_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r6_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/haiku9/r7_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r7_test.jsonl": {
+  "gold_medications": 701
+ },
+ "closed_models/haiku9/r8_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/haiku9/r8_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/main/claude-haiku-5.5_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/claude-haiku-5.5_dev_final.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/claude-haiku-5.5_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/main/claude-haiku-5.5_test_final.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/main/claude-opus-5.5_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/claude-opus-5.5_dev_final.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/claude-opus-5.5_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/main/claude-opus-5.5_test_final.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/main/gemini-3.1-pro-preview_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/gemini-3.1-pro-preview_dev_final.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/gemini-3.1-pro-preview_test.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/main/gemini-3.1-pro-preview_test_final.jsonl": {
+  "gold_medications": 700
+ },
+ "closed_models/main/gpt-6.2-astra_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/gpt-6.2-astra_dev_final.jsonl": {
+  "gold_medications": 300
+ },
+ "closed_models/main/gpt-6.2-astra_test.jsonl": {
+  "gold_medications": 724
+ },
+ "closed_models/main/gpt-6.2-astra_test_final.jsonl": {
+  "gold_medications": 700
+ },
+ "context_decide/c3/dev_lam0.0.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "context_decide/c3/dev_lam1.0.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "context_decide/c3/dev_lam2.0.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "context_decide/c3/dev_lam4.0.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "crossfit/fold0_heldout_n8_s0.jsonl": {
+  "gold_medications": 123
+ },
+ "crossfit/fold0_heldout_n8_s1.jsonl": {
+  "gold_medications": 123
+ },
+ "crossfit/fold0_heldout_n8_s2.jsonl": {
+  "gold_medications": 122
+ },
+ "crossfit/fold0_heldout_n8_s3.jsonl": {
+  "gold_medications": 122
+ },
+ "crossfit/fold1_heldout_n8_s0.jsonl": {
+  "gold_medications": 123
+ },
+ "crossfit/fold1_heldout_n8_s1.jsonl": {
+  "gold_medications": 123
+ },
+ "crossfit/fold1_heldout_n8_s2.jsonl": {
+  "gold_medications": 122
+ },
+ "crossfit/fold1_heldout_n8_s3.jsonl": {
+  "gold_medications": 122
+ },
+ "error_analysis/consensus_dev/m6_k4.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/consensus_dev/m6_k5.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/consensus_dev/m8_k4.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/consensus_dev/m8_k5.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/consensus_dev/m99_k4.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/consensus_dev/m99_k5.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/consensus_dev/m9_k4.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/consensus_dev/m9_k5.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/vote_key_dev/dev_drug_key_k3.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/vote_key_dev/dev_drug_key_k4.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/vote_key_dev/dev_drug_key_k5.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/vote_key_dev/dev_name_key_k3.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/vote_key_dev/dev_name_key_k4.jsonl": {
+  "gold_medications": 300
+ },
+ "error_analysis/vote_key_dev/dev_name_key_k5.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_claude-haiku-5.5/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_claude-haiku-5.5/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_claude-haiku-5.5/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/closed_claude-haiku-5.5/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/closed_claude-opus-5.5/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_claude-opus-5.5/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_claude-opus-5.5/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/closed_claude-opus-5.5/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/closed_gemini-3.1-pro-preview/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_gemini-3.1-pro-preview/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_gemini-3.1-pro-preview/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/closed_gemini-3.1-pro-preview/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/closed_gpt-6.2-astra/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_gpt-6.2-astra/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/closed_gpt-6.2-astra/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/closed_gpt-6.2-astra/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_2b_pl_full_strict/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_2b_pl_full_strict/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_2b_pl_full_strict/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_2b_pl_full_strict/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_8b_crop_reader/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_8b_crop_reader/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_8b_crop_reader/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_8b_crop_reader/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_8b_pl_full_strict/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_8b_pl_full_strict/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_8b_pl_full_strict/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_8b_pl_full_strict/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_8b_sd2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_8b_sd2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_8b_sd2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_8b_sd2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_qwen3vl_2b_real_sft_from_base/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_qwen3vl_2b_real_sft_from_base/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_qwen3vl_2b_real_sft_from_base/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_qwen3vl_2b_real_sft_from_base/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_qwen3vl_8b_real_sft_from_base/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_qwen3vl_8b_real_sft_from_base/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/e1_qwen3vl_8b_real_sft_from_base/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/e1_qwen3vl_8b_real_sft_from_base/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/nv_2b_setrl_shap_w1/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/nv_2b_setrl_shap_w1/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/nv_2b_setrl_shap_w1/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/nv_2b_setrl_shap_w1/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/nv_2b_setrl_shap_w3/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/nv_2b_setrl_shap_w3/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/nv_2b_setrl_shap_w3/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/nv_2b_setrl_shap_w3/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/nv_8b_setrl_shap_w1/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/nv_8b_setrl_shap_w1/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/nv_8b_setrl_shap_w1/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/nv_8b_setrl_shap_w1/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_easyocr/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_easyocr/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_easyocr/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_easyocr/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_easyocr_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_easyocr_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_easyocr_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_easyocr_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_glm_ocr/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_glm_ocr/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_glm_ocr/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_glm_ocr/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_glm_ocr_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_glm_ocr_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_glm_ocr_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_glm_ocr_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_got_ocr2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_got_ocr2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_got_ocr2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_got_ocr2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_got_ocr2_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_got_ocr2_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_got_ocr2_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_got_ocr2_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_lighton_ocr2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_lighton_ocr2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_lighton_ocr2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_lighton_ocr2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_lighton_ocr2_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_lighton_ocr2_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_lighton_ocr2_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_lighton_ocr2_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_nanonets_ocr2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_nanonets_ocr2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_nanonets_ocr2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_nanonets_ocr2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_nanonets_ocr2_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_nanonets_ocr2_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_nanonets_ocr2_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_nanonets_ocr2_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_olmocr2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_olmocr2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_olmocr2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_olmocr2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_olmocr2_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_olmocr2_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_olmocr2_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_olmocr2_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr_vl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr_vl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr_vl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr_vl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr_vl_extract/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr_vl_extract/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_paddleocr_vl_extract/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_paddleocr_vl_extract/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_trocr/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_trocr/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ocr_trocr/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ocr_trocr/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ours_8b_final_reader/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ours_8b_final_reader/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/ours_8b_final_reader/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/ours_8b_final_reader/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_full_seed1/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_full_seed1/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_full_seed1/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_full_seed1/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_full_seed2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_full_seed2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_full_seed2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_full_seed2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC1/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC1/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC1/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC1/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC1C2_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC1C2_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC1C2_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC1C2_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC1_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC1_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC1_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC1_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC2_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC2_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_noC2_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_noC2_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_rawreward_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_rawreward_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_2b_rawreward_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_2b_rawreward_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_4b_noC2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_4b_noC2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_4b_noC2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_4b_noC2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_c1_train245/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_c1_train245/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_c1_train245/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_c1_train245/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_c1_train490/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_c1_train490/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_c1_train490/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_c1_train490/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC1/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC1/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC1/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC1/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC1C2_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC1C2_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC1C2_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC1C2_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC1_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC1_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC1_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC1_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC2/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC2/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC2/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC2/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC2_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC2_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_noC2_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_noC2_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_rawreward_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_rawreward_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_8b_rawreward_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_8b_rawreward_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_gemma3_4b_full/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_gemma3_4b_full/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_gemma3_4b_full/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_gemma3_4b_full/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_gemma3_4b_full_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_gemma3_4b_full_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/paper_gemma3_4b_full_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/paper_gemma3_4b_full_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_2b_full/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_2b_full/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_2b_full/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_2b_full/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_2b_real/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_2b_real/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_2b_real/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_2b_real/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_2b_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_2b_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_2b_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_2b_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_4b_full/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_4b_full/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_4b_full/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_4b_full/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_4b_real/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_4b_real/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_4b_real/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_4b_real/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_4b_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_4b_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_4b_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_4b_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_8b_full/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_8b_full/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_8b_full/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_8b_full/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_8b_real/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_8b_real/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_8b_real/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_8b_real/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_8b_rl/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_8b_rl/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/trained_8b_rl/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/trained_8b_rl/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_GLM-4.6V/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_GLM-4.6V/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_GLM-4.6V/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_GLM-4.6V/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_InternVL3_5-8B-HF/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_InternVL3_5-8B-HF/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_InternVL3_5-8B-HF/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_InternVL3_5-8B-HF/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Mistral-Small-4-119B-2603-bf16/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Mistral-Small-4-119B-2603-bf16/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Mistral-Small-4-119B-2603-bf16/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Mistral-Small-4-119B-2603-bf16/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen2.5-VL-3B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen2.5-VL-3B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen2.5-VL-3B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen2.5-VL-3B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen2.5-VL-72B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen2.5-VL-72B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen2.5-VL-72B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen2.5-VL-72B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen2.5-VL-7B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen2.5-VL-7B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen2.5-VL-7B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen2.5-VL-7B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-235B-A22B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-235B-A22B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-235B-A22B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-235B-A22B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-2B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-2B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-2B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-2B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-32B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-32B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-32B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-32B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-4B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-4B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-4B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-4B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-8B-Instruct/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-8B-Instruct/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3-VL-8B-Instruct/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3-VL-8B-Instruct/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3.5-2B/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3.5-2B/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_Qwen3.5-2B/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_Qwen3.5-2B/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-3-12b-it/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-3-12b-it/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-3-12b-it/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-3-12b-it/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-3-27b-it/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-3-27b-it/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-3-27b-it/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-3-27b-it/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-3-4b-it/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-3-4b-it/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-3-4b-it/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-3-4b-it/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-4-31B-it/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-4-31B-it/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "fair_compare/zs_gemma-4-31B-it/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "fair_compare/zs_gemma-4-31B-it/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/ours_8b_final_reader__char_ngram/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/ours_8b_final_reader__char_ngram/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/ours_8b_final_reader__levenshtein/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/ours_8b_final_reader__levenshtein/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/ours_8b_final_reader__sapbert/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/ours_8b_final_reader__sapbert/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/ours_8b_final_reader__sapbert_xlmr/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/ours_8b_final_reader__sapbert_xlmr/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__char_ngram/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__char_ngram/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__levenshtein/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__levenshtein/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__sapbert/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__sapbert/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__sapbert_xlmr/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/linker/zs_Qwen3-VL-8B-Instruct__sapbert_xlmr/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/noimage/blank/decide_vt/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/noimage/blank/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/noimage/blank/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "final_gaps/noimage/blank/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7193
+ },
+ "final_gaps/noimage/none/decide_vt/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/noimage/none/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/noimage/none/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "final_gaps/noimage/none/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7193
+ },
+ "final_gaps/noreader/base/dev_s0.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/base/dev_s1.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/base/dev_s2.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/base/dev_s3.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/base/test_s0.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/base/test_s1.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/base/test_s2.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/base/test_s3.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/base/test_s4.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/noreader/base/test_s5.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/noreader/base/test_s6.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/noreader/base/test_s7.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/noreader/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/noreader/v1/dev_s0.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/v1/dev_s1.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/v1/dev_s2.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/v1/dev_s3.jsonl": {
+  "gold_medications": 75
+ },
+ "final_gaps/noreader/v1/test_s0.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/v1/test_s1.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/v1/test_s2.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/v1/test_s3.jsonl": {
+  "gold_medications": 88
+ },
+ "final_gaps/noreader/v1/test_s4.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/noreader/v1/test_s5.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/noreader/v1/test_s6.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/noreader/v1/test_s7.jsonl": {
+  "gold_medications": 87
+ },
+ "final_gaps/retrieval/gemma31b/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/gemma31b/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/gemma31b/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/gemma31b/test_s0.jsonl": {
+  "gold_medications": 350
+ },
+ "final_gaps/retrieval/gemma31b/test_s1.jsonl": {
+  "gold_medications": 350
+ },
+ "final_gaps/retrieval/rpvd8b/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/rpvd8b/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/rpvd8b/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/rpvd8b/test_s0.jsonl": {
+  "gold_medications": 350
+ },
+ "final_gaps/retrieval/rpvd8b/test_s1.jsonl": {
+  "gold_medications": 350
+ },
+ "final_gaps/retrieval/scored/gemma31b/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/scored/gemma31b/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/scored/gemma31b/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/scored/gemma31b/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/scored/rpvd8b/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/scored/rpvd8b/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/scored/rpvd8b/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/scored/rpvd8b/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/scored/zs8b/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/scored/zs8b/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/scored/zs8b/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/scored/zs8b/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/zs8b/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/zs8b/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/retrieval/zs8b/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/retrieval/zs8b/test_s0.jsonl": {
+  "gold_medications": 350
+ },
+ "final_gaps/retrieval/zs8b/test_s1.jsonl": {
+  "gold_medications": 350
+ },
+ "final_gaps/smoke/norea.jsonl": {
+  "gold_medications": 2
+ },
+ "final_gaps/smoke/retr.jsonl": {
+  "gold_medications": 6
+ },
+ "final_gaps/smoke/trie.jsonl": {
+  "gold_medications": 6
+ },
+ "final_gaps/smoke/trie5.jsonl": {
+  "gold_medications": 6
+ },
+ "final_gaps/trie/rpvd8b_beam1/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/rpvd8b_beam1/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/rpvd8b_beam1/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/rpvd8b_beam1/test_s0.jsonl": {
+  "gold_medications": 234
+ },
+ "final_gaps/trie/rpvd8b_beam1/test_s1.jsonl": {
+  "gold_medications": 233
+ },
+ "final_gaps/trie/rpvd8b_beam1/test_s2.jsonl": {
+  "gold_medications": 233
+ },
+ "final_gaps/trie/rpvd8b_beam5/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/rpvd8b_beam5/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/rpvd8b_beam5/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/rpvd8b_beam5/test_s0.jsonl": {
+  "gold_medications": 234
+ },
+ "final_gaps/trie/rpvd8b_beam5/test_s1.jsonl": {
+  "gold_medications": 233
+ },
+ "final_gaps/trie/rpvd8b_beam5/test_s2.jsonl": {
+  "gold_medications": 233
+ },
+ "final_gaps/trie/scored/rpvd8b_beam1/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/rpvd8b_beam1/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/rpvd8b_beam1/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/scored/rpvd8b_beam1/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/scored/rpvd8b_beam5/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/rpvd8b_beam5/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/rpvd8b_beam5/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/scored/rpvd8b_beam5/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/scored/zs8b_beam1/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/zs8b_beam1/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/zs8b_beam1/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/scored/zs8b_beam1/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/scored/zs8b_beam5/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/zs8b_beam5/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/scored/zs8b_beam5/test_raw.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/scored/zs8b_beam5/test_search.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/zs8b_beam1/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/zs8b_beam1/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/zs8b_beam1/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/zs8b_beam1/test_s0.jsonl": {
+  "gold_medications": 234
+ },
+ "final_gaps/trie/zs8b_beam1/test_s1.jsonl": {
+  "gold_medications": 233
+ },
+ "final_gaps/trie/zs8b_beam1/test_s2.jsonl": {
+  "gold_medications": 233
+ },
+ "final_gaps/trie/zs8b_beam5/dev.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/zs8b_beam5/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "final_gaps/trie/zs8b_beam5/test.jsonl": {
+  "gold_medications": 700
+ },
+ "final_gaps/trie/zs8b_beam5/test_s0.jsonl": {
+  "gold_medications": 234
+ },
+ "final_gaps/trie/zs8b_beam5/test_s1.jsonl": {
+  "gold_medications": 233
+ },
+ "final_gaps/trie/zs8b_beam5/test_s2.jsonl": {
+  "gold_medications": 233
+ },
+ "generality/answers/2b_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/2b_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/2b_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/2b_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/2b_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/2b_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/2b_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/2b_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/4b_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/4b_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/4b_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/4b_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/4b_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/4b_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/4b_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/4b_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/8b_rl/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/answers/8b_rl/test_s0.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/answers/zs_gemma3_12b/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_gemma3_12b/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_gemma3_12b/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_12b/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_12b/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_12b/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_12b/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_gemma3_12b/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_gemma3_27b/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_gemma3_27b/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_gemma3_27b/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_27b/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_27b/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_27b/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma3_27b/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_gemma3_27b/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_gemma4_31b/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_gemma4_31b/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_gemma4_31b/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma4_31b/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma4_31b/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma4_31b/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_gemma4_31b/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_gemma4_31b/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_internvl35_8b/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_internvl35_8b/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_internvl35_8b/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_internvl35_8b/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_internvl35_8b/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_internvl35_8b/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_internvl35_8b/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_internvl35_8b/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_qwen3vl_2b/dev_s0.jsonl": {
+  "gold_medications": 151
+ },
+ "generality/answers/zs_qwen3vl_2b/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_qwen3vl_2b/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_2b/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_2b/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_2b/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_2b/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_qwen3vl_2b/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_qwen3vl_4b/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_qwen3vl_4b/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_qwen3vl_4b/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_4b/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_4b/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_4b/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_4b/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_qwen3vl_4b/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_qwen3vl_8b/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_qwen3vl_8b/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "generality/answers/zs_qwen3vl_8b/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_8b/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_8b/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_8b/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "generality/answers/zs_qwen3vl_8b/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/answers/zs_qwen3vl_8b/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "generality/greedy/2b_full_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/2b_full_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/2b_real_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/2b_real_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/2b_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/2b_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/4b_full_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/4b_full_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/4b_real_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/4b_real_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/4b_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/4b_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/8b_full_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/8b_full_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/8b_real_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/8b_real_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/greedy/8b_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/greedy/8b_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/2b_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/2b_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/2b_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/2b_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3545
+ },
+ "generality/pipeline/2b_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/2b_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8231
+ },
+ "generality/pipeline/2b_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/4b_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/4b_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/4b_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/4b_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3522
+ },
+ "generality/pipeline/4b_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/4b_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7974
+ },
+ "generality/pipeline/4b_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/8b_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/8b_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/8b_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/8b_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3142
+ },
+ "generality/pipeline/8b_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/8b_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7192
+ },
+ "generality/pipeline/8b_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/closed_haiku55/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/closed_haiku55/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/closed_haiku55/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/closed_haiku55/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 2122
+ },
+ "generality/pipeline/closed_haiku55/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/closed_haiku55/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 5127
+ },
+ "generality/pipeline/closed_haiku55/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_12b/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_12b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_12b/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/zs_gemma3_12b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4079
+ },
+ "generality/pipeline/zs_gemma3_12b/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_12b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 9522
+ },
+ "generality/pipeline/zs_gemma3_12b/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_27b/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_27b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_27b/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/zs_gemma3_27b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3132
+ },
+ "generality/pipeline/zs_gemma3_27b/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma3_27b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7587
+ },
+ "generality/pipeline/zs_gemma3_27b/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma4_31b/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma4_31b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma4_31b/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/zs_gemma4_31b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 1736
+ },
+ "generality/pipeline/zs_gemma4_31b/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_gemma4_31b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 3909
+ },
+ "generality/pipeline/zs_gemma4_31b/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_internvl35_8b/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_internvl35_8b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_internvl35_8b/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/zs_internvl35_8b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4436
+ },
+ "generality/pipeline/zs_internvl35_8b/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_internvl35_8b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 9995
+ },
+ "generality/pipeline/zs_internvl35_8b/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_2b/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_2b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_2b/dev_answers.jsonl": {
+  "gold_medications": 301
+ },
+ "generality/pipeline/zs_qwen3vl_2b/dev_slots_vt.jsonl": {
+  "gold_medications": 301,
+  "slots.label": 5626
+ },
+ "generality/pipeline/zs_qwen3vl_2b/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_2b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 12829
+ },
+ "generality/pipeline/zs_qwen3vl_2b/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_4b/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_4b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_4b/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/zs_qwen3vl_4b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3525
+ },
+ "generality/pipeline/zs_qwen3vl_4b/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_4b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8142
+ },
+ "generality/pipeline/zs_qwen3vl_4b/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_8b/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_8b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_8b/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "generality/pipeline/zs_qwen3vl_8b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 2419
+ },
+ "generality/pipeline/zs_qwen3vl_8b/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/pipeline/zs_qwen3vl_8b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 5637
+ },
+ "generality/pipeline/zs_qwen3vl_8b/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "generality/smoke/zs_gemma4_31b.jsonl": {
+  "gold_medications": 1
+ },
+ "grounding/all_line_8B_s0.jsonl": {
+  "boxes.name": 825
+ },
+ "grounding/all_line_8B_s1.jsonl": {
+  "boxes.name": 1647
+ },
+ "grounding/all_line_8B_s2.jsonl": {
+  "boxes.name": 2460
+ },
+ "grounding/all_line_8B_s3.jsonl": {
+  "boxes.name": 3319
+ },
+ "grounding/all_line_8B_s4.jsonl": {
+  "boxes.name": 4156
+ },
+ "grounding/all_line_8B_s5.jsonl": {
+  "boxes.name": 4979
+ },
+ "grounding/all_line_8B_s6.jsonl": {
+  "boxes.name": 5817
+ },
+ "grounding/all_line_8B_s7.jsonl": {
+  "boxes.name": 6647
+ },
+ "more_samples/c0_rl8/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "more_samples/c0_rl8/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3383
+ },
+ "more_samples/c0_rl8/test_slots.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3383
+ },
+ "more_samples/c1_rl32/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "more_samples/c1_rl32/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 8249
+ },
+ "more_samples/c1_rl32/test_slots.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 8249
+ },
+ "more_samples/c2_rl64/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "more_samples/c2_rl64/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 13244
+ },
+ "more_samples/c2_rl64/test_slots.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 13244
+ },
+ "more_samples/c3_rl16_sft16/decide_vt_test/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "more_samples/c3_rl16_sft16/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "more_samples/c3_rl16_sft16/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "more_samples/c3_rl16_sft16/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "more_samples/c3_rl16_sft16/test_build/dev_slots.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "more_samples/c3_rl16_sft16/test_build/test_slots.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 25348
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s0.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s1.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s2.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s3.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s4.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s5.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s6.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/rl_s7.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s0.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s1.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s2.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s3.jsonl": {
+  "gold_medications": 88
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s4.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s5.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s6.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_sampling/sft_s7.jsonl": {
+  "gold_medications": 87
+ },
+ "more_samples/c3_rl16_sft16/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 25348
+ },
+ "more_samples/c4_rl32_sft32/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "more_samples/c4_rl32_sft32/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 17834
+ },
+ "more_samples/c4_rl32_sft32/test_slots.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 17834
+ },
+ "multiview/cropread_dev_s0.jsonl": {
+  "gold_medications": 262
+ },
+ "multiview/cropread_dev_s1.jsonl": {
+  "gold_medications": 262
+ },
+ "multiview/cropread_dev_s2.jsonl": {
+  "gold_medications": 262
+ },
+ "multiview/cropread_dev_s3.jsonl": {
+  "gold_medications": 262
+ },
+ "multiview/cropread_test_s0.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/cropread_test_s1.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/cropread_test_s2.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/cropread_test_s3.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/cropread_test_s4.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/cropread_test_s5.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/cropread_test_s6.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/cropread_test_s7.jsonl": {
+  "gold_medications": 302
+ },
+ "multiview/dev_slots_box.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "multiview/dev_slots_box_new.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10993
+ },
+ "multiview/dev_slots_box_new_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10993
+ },
+ "multiview/dev_slots_box_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 10774
+ },
+ "multiview/dev_slots_text.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 12945
+ },
+ "multiview/dev_slots_text_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 12945
+ },
+ "novel/answers/2b_setrl_shap_w1/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/2b_setrl_shap_w1/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/2b_setrl_shap_w1/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w1/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w1/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w1/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w1/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/2b_setrl_shap_w1/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/2b_setrl_shap_w3/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/2b_setrl_shap_w3/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/2b_setrl_shap_w3/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w3/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w3/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w3/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/2b_setrl_shap_w3/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/2b_setrl_shap_w3/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/8b_setrl_shap_w1/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/8b_setrl_shap_w1/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/8b_setrl_shap_w1/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_shap_w1/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_shap_w1/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_shap_w1/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_shap_w1/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/8b_setrl_shap_w1/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/8b_setrl_tta/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/8b_setrl_tta/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/8b_setrl_tta/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_tta/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_tta/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_tta/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_setrl_tta/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/8b_setrl_tta/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/8b_tta/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/8b_tta/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "novel/answers/8b_tta/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_tta/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_tta/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_tta/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "novel/answers/8b_tta/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/answers/8b_tta/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "novel/decide_check/base/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b/base/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b/ef1/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b/router/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b/router_ef1/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b_lik/base/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b_lik/ef1/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b_lik/router/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/decide_plus/main8b_lik/router_ef1/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/greedy/2b_setrl_shap_w1_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/greedy/2b_setrl_shap_w1_test.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/greedy/2b_setrl_shap_w3_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/greedy/2b_setrl_shap_w3_test.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/greedy/8b_setrl_shap_w1_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/greedy/8b_setrl_shap_w1_test.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/lik/dev_slots_vtl.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "novel/lik/test_slots_vtl.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7193
+ },
+ "novel/pipeline/2b_setrl_shap_w1/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/2b_setrl_shap_w1/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/2b_setrl_shap_w1/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/pipeline/2b_setrl_shap_w1/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3796
+ },
+ "novel/pipeline/2b_setrl_shap_w1/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/2b_setrl_shap_w1/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8687
+ },
+ "novel/pipeline/2b_setrl_shap_w1/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/2b_setrl_shap_w3/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/2b_setrl_shap_w3/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/2b_setrl_shap_w3/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/pipeline/2b_setrl_shap_w3/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3807
+ },
+ "novel/pipeline/2b_setrl_shap_w3/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/2b_setrl_shap_w3/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8666
+ },
+ "novel/pipeline/2b_setrl_shap_w3/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_shap_w1/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_shap_w1/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_shap_w1/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/pipeline/8b_setrl_shap_w1/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3479
+ },
+ "novel/pipeline/8b_setrl_shap_w1/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_shap_w1/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7962
+ },
+ "novel/pipeline/8b_setrl_shap_w1/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_tta/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_tta/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_tta/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/pipeline/8b_setrl_tta/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3610
+ },
+ "novel/pipeline/8b_setrl_tta/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_setrl_tta/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8353
+ },
+ "novel/pipeline/8b_setrl_tta/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_tta/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_tta/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_tta/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "novel/pipeline/8b_tta/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3261
+ },
+ "novel/pipeline/8b_tta/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "novel/pipeline/8b_tta/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7523
+ },
+ "novel/pipeline/8b_tta/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/easyocr_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/easyocr_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/easyocr_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/easyocr_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/glm_ocr_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/glm_ocr_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/glm_ocr_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/glm_ocr_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/got_ocr2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/got_ocr2_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/got_ocr2_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/got_ocr2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/invalid_lighton_missing_weights/lighton_ocr2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/invalid_lighton_missing_weights/lighton_ocr2_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/invalid_lighton_missing_weights/lighton_ocr2_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/invalid_lighton_missing_weights/lighton_ocr2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/lighton_ocr2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/lighton_ocr2_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/lighton_ocr2_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/lighton_ocr2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/nanonets_ocr2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/nanonets_ocr2_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/nanonets_ocr2_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/nanonets_ocr2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/glm_ocr_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/glm_ocr_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/nanonets_ocr2_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/nanonets_ocr2_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/olmocr2_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/olmocr2_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/paddleocr_vl_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/old_extract_before_latex_cleanup/paddleocr_vl_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/olmocr2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/olmocr2_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/olmocr2_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/olmocr2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/paddleocr_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/paddleocr_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/paddleocr_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/paddleocr_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/paddleocr_vl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/paddleocr_vl_extract_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/paddleocr_vl_extract_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/paddleocr_vl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "ocr_baselines/trocr_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "ocr_baselines/trocr_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/answers/2b_main_seed1/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_main_seed1/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_main_seed1/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed1/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed1/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed1/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed1/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_main_seed1/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_main_seed2/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_main_seed2/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_main_seed2/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed2/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed2/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed2/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_main_seed2/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_main_seed2/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC1C2_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC1C2_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC1C2_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1C2_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1C2_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1C2_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1C2_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC1C2_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC1_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC1_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC1_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC1_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC1_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC2_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC2_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC2_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC2_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC2_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC2_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC2_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC2_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC3/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC3/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_noC3/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC3/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC3/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC3/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_noC3/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_noC3/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_rawreward_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_rawreward_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/2b_rawreward_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_rawreward_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_rawreward_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_rawreward_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/2b_rawreward_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/2b_rawreward_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_c1_train245/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_c1_train245/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_c1_train245/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train245/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train245/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train245/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train245/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_c1_train245/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_c1_train490/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_c1_train490/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_c1_train490/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train490/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train490/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train490/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train490/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_c1_train490/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_c1_train980/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_c1_train980/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_c1_train980/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train980/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train980/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train980/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_c1_train980/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_c1_train980/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_k1/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/answers/8b_k1/test_s0.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/answers/8b_k17/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/answers/8b_k17/test_s0.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/answers/8b_k25/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/answers/8b_k25/test_s0.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/answers/8b_k3/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/answers/8b_k3/test_s0.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/answers/8b_k5/dev_s0.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/answers/8b_k5/test_s0.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/answers/8b_main_seed1/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_main_seed1/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_main_seed1/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed1/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed1/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed1/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed1/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_main_seed1/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_main_seed2/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_main_seed2/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_main_seed2/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed2/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed2/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed2/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_main_seed2/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_main_seed2/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC1C2_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC1C2_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC1C2_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1C2_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1C2_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1C2_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1C2_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC1C2_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC1_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC1_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC1_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC1_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC1_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC2_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC2_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC2_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC2_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC2_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC2_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC2_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC2_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC3/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC3/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_noC3/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC3/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC3/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC3/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_noC3/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_noC3/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_rawreward_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_rawreward_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/8b_rawreward_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_rawreward_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_rawreward_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_rawreward_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/8b_rawreward_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/8b_rawreward_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/gemma3_4b_full_rl/dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/gemma3_4b_full_rl/dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "paper/answers/gemma3_4b_full_rl/test_s0.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/gemma3_4b_full_rl/test_s1.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/gemma3_4b_full_rl/test_s2.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/gemma3_4b_full_rl/test_s3.jsonl": {
+  "gold_medications": 117
+ },
+ "paper/answers/gemma3_4b_full_rl/test_s4.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/answers/gemma3_4b_full_rl/test_s5.jsonl": {
+  "gold_medications": 116
+ },
+ "paper/greedy/2b_full_seed1_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_full_seed1_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/2b_full_seed2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_full_seed2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/2b_noC1C2_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_noC1C2_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/2b_noC1_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_noC1_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_noC1_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/2b_noC1_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/2b_noC2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_noC2_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_noC2_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/2b_noC2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/2b_rawreward_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/2b_rawreward_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/4b_noC2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/4b_noC2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_c1_train245_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_c1_train245_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_c1_train490_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_c1_train490_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_noC1C2_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_noC1C2_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_noC1_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_noC1_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_noC1_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_noC1_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_noC2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_noC2_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_noC2_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_noC2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/8b_rawreward_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/8b_rawreward_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/gemma3_4b_full_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/gemma3_4b_full_rl_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy/gemma3_4b_full_rl_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy/gemma3_4b_full_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy_e1/2b_pl_full_strict_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy_e1/2b_pl_full_strict_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy_e1/8b_crop_reader_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy_e1/8b_crop_reader_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy_e1/8b_pl_full_strict_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy_e1/8b_pl_full_strict_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy_e1/8b_sd2_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy_e1/8b_sd2_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy_e1/qwen3vl_2b_real_sft_from_base_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy_e1/qwen3vl_2b_real_sft_from_base_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/greedy_e1/qwen3vl_8b_real_sft_from_base_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/greedy_e1/qwen3vl_8b_real_sft_from_base_test.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed1/decide_noverifier/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_main_seed1/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed1/decide_vt/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_main_seed1/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed1/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_main_seed1/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3624
+ },
+ "paper/pipeline/2b_main_seed1/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed1/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8151
+ },
+ "paper/pipeline/2b_main_seed1/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed2/decide_noverifier/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_main_seed2/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed2/decide_vt/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_main_seed2/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed2/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_main_seed2/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3558
+ },
+ "paper/pipeline/2b_main_seed2/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_main_seed2/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8078
+ },
+ "paper/pipeline/2b_main_seed2/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1C2_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1C2_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1C2_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_noC1C2_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4415
+ },
+ "paper/pipeline/2b_noC1C2_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1C2_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 9936
+ },
+ "paper/pipeline/2b_noC1C2_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_noC1_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3745
+ },
+ "paper/pipeline/2b_noC1_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC1_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8659
+ },
+ "paper/pipeline/2b_noC1_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC2_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC2_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC2_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_noC2_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3749
+ },
+ "paper/pipeline/2b_noC2_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC2_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8583
+ },
+ "paper/pipeline/2b_noC2_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC3/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC3/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC3/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_noC3/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4811
+ },
+ "paper/pipeline/2b_noC3/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_noC3/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 10881
+ },
+ "paper/pipeline/2b_noC3/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_rawreward_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_rawreward_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_rawreward_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/2b_rawreward_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3645
+ },
+ "paper/pipeline/2b_rawreward_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/2b_rawreward_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8287
+ },
+ "paper/pipeline/2b_rawreward_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train245/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train245/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train245/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_c1_train245/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4797
+ },
+ "paper/pipeline/8b_c1_train245/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train245/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 11222
+ },
+ "paper/pipeline/8b_c1_train245/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train490/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train490/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train490/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_c1_train490/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4711
+ },
+ "paper/pipeline/8b_c1_train490/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train490/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 10939
+ },
+ "paper/pipeline/8b_c1_train490/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train980/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train980/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train980/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_c1_train980/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4393
+ },
+ "paper/pipeline/8b_c1_train980/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_c1_train980/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 10139
+ },
+ "paper/pipeline/8b_c1_train980/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k1/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k1/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k1/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_k1/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 988
+ },
+ "paper/pipeline/8b_k1/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k1/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 2245
+ },
+ "paper/pipeline/8b_k1/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k17/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k17/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k17/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_k17/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 4681
+ },
+ "paper/pipeline/8b_k17/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k17/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 10735
+ },
+ "paper/pipeline/8b_k17/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k25/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k25/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k25/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_k25/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 6050
+ },
+ "paper/pipeline/8b_k25/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k25/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 13834
+ },
+ "paper/pipeline/8b_k25/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k3/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k3/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k3/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_k3/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 1654
+ },
+ "paper/pipeline/8b_k3/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k3/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 3754
+ },
+ "paper/pipeline/8b_k3/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k5/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k5/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k5/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_k5/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 2185
+ },
+ "paper/pipeline/8b_k5/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_k5/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 5036
+ },
+ "paper/pipeline/8b_k5/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed1/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed1/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed1/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_main_seed1/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3117
+ },
+ "paper/pipeline/8b_main_seed1/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed1/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7105
+ },
+ "paper/pipeline/8b_main_seed1/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed2/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed2/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed2/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_main_seed2/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3121
+ },
+ "paper/pipeline/8b_main_seed2/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_main_seed2/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7250
+ },
+ "paper/pipeline/8b_main_seed2/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1C2_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1C2_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1C2_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_noC1C2_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3677
+ },
+ "paper/pipeline/8b_noC1C2_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1C2_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8651
+ },
+ "paper/pipeline/8b_noC1C2_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_noC1_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3137
+ },
+ "paper/pipeline/8b_noC1_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC1_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7232
+ },
+ "paper/pipeline/8b_noC1_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC2_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC2_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC2_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_noC2_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3243
+ },
+ "paper/pipeline/8b_noC2_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC2_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7596
+ },
+ "paper/pipeline/8b_noC2_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC3/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC3/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC3/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_noC3/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3863
+ },
+ "paper/pipeline/8b_noC3/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_noC3/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8883
+ },
+ "paper/pipeline/8b_noC3/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_rawreward_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_rawreward_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_rawreward_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/8b_rawreward_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3406
+ },
+ "paper/pipeline/8b_rawreward_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/8b_rawreward_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7880
+ },
+ "paper/pipeline/8b_rawreward_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/gemma3_4b_full_rl/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/gemma3_4b_full_rl/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/gemma3_4b_full_rl/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "paper/pipeline/gemma3_4b_full_rl/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3305
+ },
+ "paper/pipeline/gemma3_4b_full_rl/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/pipeline/gemma3_4b_full_rl/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7909
+ },
+ "paper/pipeline/gemma3_4b_full_rl/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "paper/smoke_gemma/sample_dev.jsonl": {
+  "gold_medications": 2
+ },
+ "passk/8b_rl_dev_n128_s0.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_rl_dev_n128_s1.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_rl_dev_n128_s2.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_rl_dev_n128_s3.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_rl_dev_n128_s4.jsonl": {
+  "gold_medications": 37
+ },
+ "passk/8b_rl_dev_n128_s5.jsonl": {
+  "gold_medications": 37
+ },
+ "passk/8b_rl_dev_n128_s6.jsonl": {
+  "gold_medications": 37
+ },
+ "passk/8b_rl_dev_n128_s7.jsonl": {
+  "gold_medications": 37
+ },
+ "passk/8b_sft_dev_n128_s0.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_sft_dev_n128_s1.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_sft_dev_n128_s2.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_sft_dev_n128_s3.jsonl": {
+  "gold_medications": 38
+ },
+ "passk/8b_sft_dev_n128_s4.jsonl": {
+  "gold_medications": 37
+ },
+ "passk/8b_sft_dev_n128_s5.jsonl": {
+  "gold_medications": 37
+ },
+ "passk/8b_sft_dev_n128_s6.jsonl": {
+  "gold_medications": 37
+ },
+ "passk/8b_sft_dev_n128_s7.jsonl": {
+  "gold_medications": 37
+ },
+ "round_dec03/S1_escape_v1/dev_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "round_dec03/S2_fc_v1/dev_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "round_dec03/S3_v_s3/dev_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "round_dec03/S4_crop_avg_v1/dev_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "round_dec03/baseline/dev_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "round_dec03/slots/S1_escape_v1_dev.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "round_dec03/slots/S2_fc_v1_dev.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "round_dec03/slots/S3_v_s3_dev.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "round_dec03/slots/S4_crop_avg_v1_dev.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "round_dec03/slots/baseline_dev.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "safety/astra_verifier/decide_noverifier/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "safety/astra_verifier/decide_noverifier/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "safety/astra_verifier/decide_vt_dev/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "safety/astra_verifier/decide_vt_test/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "safety/astra_verifier/decide_vt_test/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "safety/astra_verifier/dev_answers.jsonl": {
+  "gold_medications": 300
+ },
+ "safety/astra_verifier/dev_gate/b_dev_best.jsonl": {
+  "gold_medications": 300
+ },
+ "safety/astra_verifier/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 1047
+ },
+ "safety/astra_verifier/test_answers.jsonl": {
+  "gold_medications": 700
+ },
+ "safety/astra_verifier/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 2407
+ },
+ "safety/astra_verifier/vote/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "safety/flag_class/dev_all.jsonl": {
+  "gold_medications": 300
+ },
+ "safety/flag_class/dev_asserted.jsonl": {
+  "gold_medications": 300
+ },
+ "slot_vote/8b_rl_lexv3c10/dev_slots.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 2682
+ },
+ "test_eval_v2/2b_pl_full_2stage/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/2b_pl_full_2stage/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/2b_pl_full_strict/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/2b_pl_full_strict/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/2b_pl_pilot_strict/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/2b_pl_pilot_strict/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_crop_pl_v3/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_crop_pl_v3/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_crop_pl_v3_grpo/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_crop_pl_v3_grpo/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_crop_reader/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_crop_reader/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_pl_full_strict/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_pl_full_strict/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_pl_grpo/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_pl_grpo/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_sd2/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/8b_sd2/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_augment/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_augment/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_baseline/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_baseline/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_hires/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_hires/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_vision/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_ablation_vision/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_best_of_n_control/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_best_of_n_control/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_best_of_n_sft/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_best_of_n_sft/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_combo_bon/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_combo_bon/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_combo_grpo/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_combo_grpo/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_grpo_newlex/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_grpo_newlex/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_pseudo_sft/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_pseudo_sft/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_real_sft_from_curriculum/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_real_sft_from_curriculum/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_realonly_from_base/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_realonly_from_base/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_rl_group16/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_rl_group16/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_rl_lowkl/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_rl_lowkl/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_rl_reward_v2/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_rl_reward_v2/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_synA_realsft/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_synA_realsft/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_synB_joint/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_2b_synB_joint/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_8b_grpo/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_8b_grpo/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_8b_pseudo_sft/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_8b_pseudo_sft/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_8b_real_sft_from_base/pp.jsonl": {
+  "gold_medications": 700
+ },
+ "test_eval_v2/qwen3vl_8b_real_sft_from_base/raw.jsonl": {
+  "gold_medications": 700
+ },
+ "thinking_probe/gemma-4-31B-it-thinking_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/gemma-4-31B-it-thinking_dev_s0.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/gemma-4-31B-it-thinking_dev_s1.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/gemma-4-31B-it-thinking_dev_s2.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/gemma-4-31B-it-thinking_dev_s3.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/gemma-4-31B-it-thinking_dev_s4.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/gemma-4-31B-it-thinking_dev_s5.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/pilot_gemma4_31b.jsonl": {
+  "gold_medications": 5
+ },
+ "thinking_probe/pilot_qwen3vl32b_thinking.jsonl": {
+  "gold_medications": 5
+ },
+ "thinking_probe/qwen3-vl-32b-thinking_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/qwen3-vl-32b-thinking_dev_s0.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/qwen3-vl-32b-thinking_dev_s1.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/qwen3-vl-32b-thinking_dev_s2.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/qwen3-vl-32b-thinking_dev_s3.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/qwen3-vl-32b-thinking_dev_s4.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/qwen3-vl-32b-thinking_dev_s5.jsonl": {
+  "gold_medications": 50
+ },
+ "thinking_probe/scored/gemma-4-31B-it-thinking/dev_best.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/scored/gemma-4-31B-it-thinking/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/scored/gemma-4-31B-it-thinking/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/scored/qwen3-vl-32b-thinking/dev_best.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/scored/qwen3-vl-32b-thinking/dev_raw.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/scored/qwen3-vl-32b-thinking/dev_search.jsonl": {
+  "gold_medications": 300
+ },
+ "thinking_probe/scored/reference_gemma-4-31B-it_thinking_off/dev_best.jsonl": {
+  "gold_medications": 300
+ },
+ "verifier_size/2b_r2b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3545
+ },
+ "verifier_size/2b_r2b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8231
+ },
+ "verifier_size/2b_r8b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "verifier_size/2b_r8b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "verifier_size/2b_r8b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7193
+ },
+ "verifier_size/32b_r2b/decide_dev/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "verifier_size/32b_r2b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3545
+ },
+ "verifier_size/32b_r2b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8231
+ },
+ "verifier_size/32b_r8b/decide_dev/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "verifier_size/32b_r8b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "verifier_size/32b_r8b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7193
+ },
+ "verifier_size/4b_r2b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3545
+ },
+ "verifier_size/4b_r2b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 8231
+ },
+ "verifier_size/4b_r8b/decide_vt/test_pred.jsonl": {
+  "gold_medications": 700
+ },
+ "verifier_size/4b_r8b/dev_slots_vt.jsonl": {
+  "gold_medications": 300,
+  "slots.label": 3140
+ },
+ "verifier_size/4b_r8b/test_slots_vt.jsonl": {
+  "gold_medications": 700,
+  "slots.label": 7193
+ },
+ "verifier_size/ref_r2b_dev/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "verifier_size/ref_r8b_dev/dev_oof_pred.jsonl": {
+  "gold_medications": 300
+ },
+ "verifier_size/verifier_32b_smoke/dev16_slots_vt.jsonl": {
+  "gold_medications": 16,
+  "slots.label": 200
+ },
+ "zero_shot_fair/GLM-4.6V_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/GLM-4.6V_dev_s0.jsonl": {
+  "gold_medications": 150
+ },
+ "zero_shot_fair/GLM-4.6V_dev_s1.jsonl": {
+  "gold_medications": 150
+ },
+ "zero_shot_fair/GLM-4.6V_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/GLM-4.6V_test_s0.jsonl": {
+  "gold_medications": 350
+ },
+ "zero_shot_fair/GLM-4.6V_test_s1.jsonl": {
+  "gold_medications": 350
+ },
+ "zero_shot_fair/InternVL3_5-8B-HF_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/InternVL3_5-8B-HF_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Mistral-Small-4-119B-2603-bf16_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Mistral-Small-4-119B-2603-bf16_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen2.5-VL-3B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen2.5-VL-3B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen2.5-VL-72B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen2.5-VL-72B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen2.5-VL-7B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen2.5-VL-7B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen3-VL-235B-A22B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen3-VL-235B-A22B-Instruct_dev_s0.jsonl": {
+  "gold_medications": 75
+ },
+ "zero_shot_fair/Qwen3-VL-235B-A22B-Instruct_dev_s1.jsonl": {
+  "gold_medications": 75
+ },
+ "zero_shot_fair/Qwen3-VL-235B-A22B-Instruct_dev_s2.jsonl": {
+  "gold_medications": 75
+ },
+ "zero_shot_fair/Qwen3-VL-235B-A22B-Instruct_dev_s3.jsonl": {
+  "gold_medications": 75
+ },
+ "zero_shot_fair/Qwen3-VL-235B-A22B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen3-VL-2B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen3-VL-2B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen3-VL-32B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen3-VL-32B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen3-VL-4B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen3-VL-4B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen3-VL-8B-Instruct_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen3-VL-8B-Instruct_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/Qwen3.5-2B_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/Qwen3.5-2B_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/gemma-3-12b-it_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/gemma-3-12b-it_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/gemma-3-27b-it_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/gemma-3-27b-it_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/gemma-3-4b-it_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/gemma-3-4b-it_test.jsonl": {
+  "gold_medications": 700
+ },
+ "zero_shot_fair/gemma-4-31B-it_dev.jsonl": {
+  "gold_medications": 300
+ },
+ "zero_shot_fair/gemma-4-31B-it_test.jsonl": {
+  "gold_medications": 700
+ }
+}

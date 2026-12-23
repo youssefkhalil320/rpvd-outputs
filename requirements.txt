@@ -1,0 +1,27 @@
+# Exact versions of the environment the paper's runs used (Python 3.10.12, Linux, AMD MI210 GPUs with ROCm 6.3).
+# On NVIDIA GPUs install the CUDA builds of the same torch/torchvision versions instead of the ROCm ones:
+#   pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+--extra-index-url https://download.pytorch.org/whl/rocm6.3
+torch==2.7.1
+torchvision==0.22.1
+transformers==5.16.1
+accelerate==1.14.0
+peft==0.20.0
+safetensors==0.8.0
+tokenizers==0.23.1
+sentencepiece==0.2.2
+huggingface_hub==1.29.0
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+RapidFuzz==3.14.5
+regex==2026.7.19
+pillow==12.3.0
+protobuf==7.36.0
+requests==2.34.2
+tqdm==4.70.0
+wandb==0.29.0
+jiwer==4.0.0
+opencv-python-headless==5.0.0.93
+# Optional, only for the OCR baselines (Table 7) and the absorption plot:
+#   easyocr==1.7.2   paddleocr (separate environment, see provenance/job_commands.md)   matplotlib
